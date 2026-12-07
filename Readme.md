@@ -1,4 +1,4 @@
-# Feture merge & decomposition Experiments
+# Feature merge & decomposition Experiments
 
 합성 데이터로 contrastive encoder의 표현 구조를 보는 실험 모음이다. 원자 feature와 그 조합을 정해 두고, 고정된 비선형 mixer로 섞은 관측만 encoder에 준 뒤, 학습된 3D·4D 구면 표현을 정답 구조와 비교한다.
 
