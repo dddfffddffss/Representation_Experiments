@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+
+# ex2_report.py가 ex2/results/ex2_runs.json에서 다시 만드는 파일
+ex2/results/ex2_viewer.html
+ex2/results/site/

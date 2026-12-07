@@ -1,0 +1,1024 @@
+252 runs, 32 workers x 2 threads
+[x|instance|infonce|p0.5|d4|s2] animal_xbg=0.459 conflict=0.786 SxN=0.207 neg=[0.17, 0.33, 0.17, 0.33] 23.1s
+[x|instance|infonce|p0.5|d3|s1] animal_xbg=0.598 conflict=0.861 SxN=0.148 neg=[0.17, 0.33, 0.17, 0.33] 23.2s
+[x|instance|infonce|p0.5|d3|s2] animal_xbg=0.643 conflict=0.921 SxN=0.034 neg=[0.17, 0.33, 0.17, 0.33] 23.5s
+[x|instance|infonce|p0.5|d3|s0] animal_xbg=0.593 conflict=0.889 SxN=0.200 neg=[0.17, 0.33, 0.17, 0.33] 24.0s
+[x|instance|infonce|p0.5|d4|s0] animal_xbg=0.471 conflict=0.830 SxN=0.252 neg=[0.17, 0.33, 0.17, 0.33] 25.9s
+[x|instance|locrl_inf|p0.5|d4|s0] animal_xbg=0.668 conflict=0.913 SxN=0.161 neg=[0.17, 0.33, 0.17, 0.33] 28.0s
+[x|instance|locrl_inf|p0.5|d3|s2] animal_xbg=0.620 conflict=0.892 SxN=0.053 neg=[0.17, 0.33, 0.17, 0.33] 28.4s
+[x|instance|locrl_inf|p0.5|d3|s0] animal_xbg=0.480 conflict=0.792 SxN=0.247 neg=[0.17, 0.33, 0.17, 0.33] 28.5s
+[x|instance|locrl_inf|p0.5|d4|s2] animal_xbg=0.519 conflict=0.813 SxN=0.152 neg=[0.17, 0.33, 0.17, 0.33] 28.8s
+[x|instance|infonce|p0.5|d4|s1] animal_xbg=0.418 conflict=0.777 SxN=0.232 neg=[0.17, 0.33, 0.17, 0.33] 28.8s
+[x|instance|locrl_t0.03125|p0.5|d3|s1] animal_xbg=0.302 conflict=0.363 SxN=0.411 neg=[0.95, 0.04, 0.02, 0.0] 29.1s
+[x|instance|locrl_inf|p0.5|d4|s1] animal_xbg=0.425 conflict=0.789 SxN=0.277 neg=[0.17, 0.33, 0.17, 0.33] 29.4s
+[x|instance|locrl_t0.125|p0.5|d3|s0] animal_xbg=0.427 conflict=0.507 SxN=0.107 neg=[0.59, 0.24, 0.11, 0.06] 30.0s
+[x|instance|locrl_t0.5|p0.5|d3|s1] animal_xbg=0.003 conflict=0.442 SxN=0.979 neg=[0.3, 0.33, 0.17, 0.2] 30.3s
+[x|instance|bg_oracle|p0.5|d3|s0] animal_xbg=0.641 conflict=0.857 SxN=0.159 neg=[0.33, 0.67, 0.0, 0.0] 31.3s
+[x|instance|locrl_t0.5|p0.5|d4|s1] animal_xbg=0.009 conflict=0.469 SxN=0.915 neg=[0.3, 0.33, 0.17, 0.2] 31.5s
+[x|instance|bg_oracle|p0.5|d3|s1] animal_xbg=0.799 conflict=0.934 SxN=0.083 neg=[0.33, 0.67, 0.0, 0.0] 31.2s
+[x|instance|locrl_t0.03125|p0.5|d4|s0] animal_xbg=0.349 conflict=0.374 SxN=0.326 neg=[0.94, 0.05, 0.01, 0.0] 31.7s
+[x|instance|locrl_t0.03125|p0.5|d4|s1] animal_xbg=0.405 conflict=0.351 SxN=0.255 neg=[0.95, 0.04, 0.02, 0.0] 31.7s
+[x|instance|locrl_t0.5|p0.5|d4|s2] animal_xbg=0.029 conflict=0.615 SxN=0.910 neg=[0.3, 0.33, 0.17, 0.2] 32.1s
+[x|instance|locrl_t0.125|p0.5|d4|s1] animal_xbg=0.294 conflict=0.377 SxN=0.574 neg=[0.6, 0.23, 0.12, 0.06] 32.3s
+[x|instance|locrl_inf|p0.5|d3|s1] animal_xbg=0.632 conflict=0.888 SxN=0.132 neg=[0.17, 0.33, 0.17, 0.33] 32.5s
+[x|instance|locrl_t0.03125|p0.5|d4|s2] animal_xbg=0.407 conflict=0.418 SxN=0.145 neg=[0.94, 0.04, 0.01, 0.0] 32.3s
+[x|instance|locrl_t0.5|p0.5|d4|s0] animal_xbg=0.032 conflict=0.362 SxN=0.841 neg=[0.3, 0.33, 0.16, 0.2] 32.6s
+[x|instance|locrl_t0.125|p0.5|d4|s0] animal_xbg=0.345 conflict=0.431 SxN=0.288 neg=[0.59, 0.24, 0.11, 0.06] 32.6s
+[x|instance|locrl_t0.03125|p0.5|d3|s2] animal_xbg=0.322 conflict=0.318 SxN=0.390 neg=[0.94, 0.04, 0.01, 0.0] 32.8s
+[x|instance|locrl_t0.5|p0.5|d3|s2] animal_xbg=0.008 conflict=0.441 SxN=0.936 neg=[0.3, 0.33, 0.17, 0.2] 33.5s
+[x|instance|locrl_t0.125|p0.5|d3|s2] animal_xbg=0.303 conflict=0.334 SxN=0.561 neg=[0.6, 0.23, 0.11, 0.06] 33.5s
+[x|instance|locrl_t0.125|p0.5|d3|s1] animal_xbg=0.319 conflict=0.393 SxN=0.355 neg=[0.6, 0.23, 0.12, 0.06] 34.4s
+[x|instance|locrl_t0.125|p0.5|d4|s2] animal_xbg=0.348 conflict=0.420 SxN=0.254 neg=[0.6, 0.23, 0.11, 0.06] 35.8s
+[x|instance|locrl_t0.5|p0.5|d3|s0] animal_xbg=0.055 conflict=0.477 SxN=0.874 neg=[0.3, 0.33, 0.16, 0.2] 36.3s
+[x|instance|locrl_t0.03125|p0.5|d3|s0] animal_xbg=0.315 conflict=0.374 SxN=0.527 neg=[0.94, 0.05, 0.01, 0.0] 36.3s
+[x|instance|infonce|p0.75|d4|s1] animal_xbg=0.541 conflict=0.731 SxN=0.136 neg=[0.21, 0.31, 0.12, 0.36] 20.4s
+[x|instance|infonce|p0.75|d3|s1] animal_xbg=0.663 conflict=0.847 SxN=0.039 neg=[0.21, 0.31, 0.12, 0.36] 21.5s
+[x|instance|infonce|p0.75|d3|s2] animal_xbg=0.695 conflict=0.882 SxN=0.052 neg=[0.21, 0.31, 0.13, 0.36] 21.2s
+[x|instance|infonce|p0.75|d4|s2] animal_xbg=0.338 conflict=0.510 SxN=0.380 neg=[0.21, 0.31, 0.13, 0.36] 21.2s
+[x|instance|bg_oracle|p0.5|d3|s2] animal_xbg=0.351 conflict=0.645 SxN=0.516 neg=[0.33, 0.67, 0.0, 0.0] 27.1s
+[x|instance|infonce|p0.75|d3|s0] animal_xbg=0.636 conflict=0.830 SxN=0.055 neg=[0.21, 0.31, 0.12, 0.36] 24.5s
+[x|instance|bg_oracle|p0.5|d4|s0] animal_xbg=0.390 conflict=0.701 SxN=0.295 neg=[0.33, 0.67, 0.0, 0.0] 28.1s
+[x|instance|infonce|p0.75|d4|s0] animal_xbg=0.565 conflict=0.746 SxN=0.201 neg=[0.21, 0.31, 0.12, 0.36] 23.4s
+[x|instance|bg_oracle|p0.5|d4|s1] animal_xbg=0.377 conflict=0.733 SxN=0.462 neg=[0.33, 0.67, 0.0, 0.0] 29.2s
+[x|instance|locrl_inf|p0.75|d3|s0] animal_xbg=0.531 conflict=0.697 SxN=0.143 neg=[0.21, 0.31, 0.13, 0.36] 24.2s
+[x|instance|locrl_inf|p0.75|d3|s1] animal_xbg=0.679 conflict=0.861 SxN=0.037 neg=[0.21, 0.31, 0.12, 0.36] 25.6s
+[x|instance|locrl_inf|p0.75|d4|s0] animal_xbg=0.690 conflict=0.839 SxN=0.108 neg=[0.21, 0.31, 0.13, 0.36] 24.7s
+[x|instance|locrl_inf|p0.75|d3|s2] animal_xbg=0.573 conflict=0.713 SxN=0.083 neg=[0.21, 0.31, 0.12, 0.36] 25.2s
+[x|instance|bg_oracle|p0.5|d4|s2] animal_xbg=0.543 conflict=0.815 SxN=0.247 neg=[0.33, 0.67, 0.0, 0.0] 31.6s
+[x|instance|locrl_inf|p0.75|d4|s2] animal_xbg=0.548 conflict=0.905 SxN=0.048 neg=[0.21, 0.31, 0.12, 0.36] 26.1s
+[x|instance|locrl_t0.5|p0.75|d4|s1] animal_xbg=0.045 conflict=0.338 SxN=0.905 neg=[0.36, 0.3, 0.13, 0.21] 26.8s
+[x|instance|locrl_t0.125|p0.75|d3|s0] animal_xbg=0.317 conflict=0.378 SxN=0.401 neg=[0.63, 0.21, 0.09, 0.07] 26.7s
+[x|instance|locrl_t0.5|p0.75|d4|s0] animal_xbg=0.028 conflict=0.198 SxN=0.892 neg=[0.35, 0.3, 0.13, 0.23] 27.3s
+[x|instance|locrl_t0.125|p0.75|d3|s2] animal_xbg=0.310 conflict=0.362 SxN=0.417 neg=[0.65, 0.19, 0.09, 0.06] 27.0s
+[x|instance|locrl_t0.5|p0.75|d3|s1] animal_xbg=0.017 conflict=0.103 SxN=0.966 neg=[0.36, 0.3, 0.13, 0.21] 27.9s
+[x|instance|locrl_t0.5|p0.75|d4|s2] animal_xbg=0.037 conflict=0.204 SxN=0.882 neg=[0.36, 0.29, 0.13, 0.22] 27.3s
+[x|instance|locrl_t0.5|p0.75|d3|s0] animal_xbg=0.063 conflict=0.296 SxN=0.812 neg=[0.35, 0.3, 0.13, 0.23] 28.4s
+[x|instance|locrl_t0.5|p0.75|d3|s2] animal_xbg=0.270 conflict=0.595 SxN=0.617 neg=[0.36, 0.29, 0.13, 0.22] 28.2s
+[x|instance|locrl_t0.125|p0.75|d4|s0] animal_xbg=0.154 conflict=0.347 SxN=0.808 neg=[0.63, 0.21, 0.09, 0.07] 27.2s
+[x|instance|locrl_t0.125|p0.75|d4|s1] animal_xbg=0.288 conflict=0.542 SxN=0.572 neg=[0.65, 0.2, 0.1, 0.06] 26.9s
+[x|instance|locrl_t0.125|p0.75|d4|s2] animal_xbg=0.353 conflict=0.574 SxN=0.407 neg=[0.65, 0.19, 0.09, 0.06] 27.3s
+[x|instance|locrl_inf|p0.75|d4|s1] animal_xbg=0.631 conflict=0.807 SxN=0.141 neg=[0.21, 0.31, 0.12, 0.36] 31.4s
+[x|instance|locrl_t0.03125|p0.75|d4|s0] animal_xbg=0.344 conflict=0.392 SxN=0.341 neg=[0.94, 0.04, 0.01, 0.0] 27.8s
+[x|instance|locrl_t0.125|p0.75|d3|s1] animal_xbg=0.375 conflict=0.410 SxN=0.351 neg=[0.65, 0.2, 0.1, 0.06] 31.8s
+[x|instance|locrl_t0.03125|p0.75|d3|s2] animal_xbg=0.396 conflict=0.383 SxN=0.120 neg=[0.95, 0.03, 0.01, 0.0] 29.1s
+[x|instance|locrl_t0.03125|p0.75|d3|s1] animal_xbg=0.335 conflict=0.366 SxN=0.288 neg=[0.95, 0.03, 0.01, 0.0] 30.6s
+[x|instance|locrl_t0.03125|p0.75|d3|s0] animal_xbg=0.398 conflict=0.379 SxN=0.168 neg=[0.94, 0.04, 0.01, 0.0] 33.7s
+[x|instance|infonce|p0.9|d3|s1] animal_xbg=0.518 conflict=0.658 SxN=0.057 neg=[0.27, 0.26, 0.06, 0.4] 19.6s
+[x|instance|bg_oracle|p0.75|d3|s0] animal_xbg=0.444 conflict=0.778 SxN=0.408 neg=[0.41, 0.59, 0.0, 0.0] 25.4s
+[x|instance|locrl_t0.03125|p0.75|d4|s1] animal_xbg=0.413 conflict=0.391 SxN=0.111 neg=[0.95, 0.03, 0.01, 0.0] 26.3s
+[x|instance|infonce|p0.9|d3|s2] animal_xbg=0.644 conflict=0.540 SxN=0.136 neg=[0.27, 0.26, 0.06, 0.4] 20.6s
+[x|instance|bg_oracle|p0.75|d3|s1] animal_xbg=0.555 conflict=0.863 SxN=0.293 neg=[0.41, 0.59, 0.0, 0.0] 25.6s
+[x|instance|bg_oracle|p0.75|d3|s2] animal_xbg=0.540 conflict=0.820 SxN=0.217 neg=[0.41, 0.59, 0.0, 0.0] 26.1s
+[x|instance|locrl_t0.03125|p0.75|d4|s2] animal_xbg=0.397 conflict=0.387 SxN=0.108 neg=[0.95, 0.03, 0.01, 0.0] 27.2s
+[x|instance|bg_oracle|p0.75|d4|s1] animal_xbg=0.398 conflict=0.722 SxN=0.360 neg=[0.41, 0.59, 0.0, 0.0] 26.0s
+[x|instance|bg_oracle|p0.75|d4|s0] animal_xbg=0.420 conflict=0.671 SxN=0.378 neg=[0.41, 0.59, 0.0, 0.0] 27.5s
+[x|instance|infonce|p0.9|d4|s1] animal_xbg=0.602 conflict=0.787 SxN=0.067 neg=[0.27, 0.26, 0.06, 0.4] 22.5s
+[x|instance|infonce|p0.9|d3|s0] animal_xbg=0.650 conflict=0.798 SxN=0.071 neg=[0.27, 0.26, 0.06, 0.4] 25.9s
+[x|instance|bg_oracle|p0.75|d4|s2] animal_xbg=0.535 conflict=0.870 SxN=0.155 neg=[0.41, 0.59, 0.0, 0.0] 28.3s
+[x|instance|infonce|p0.9|d4|s2] animal_xbg=0.470 conflict=0.600 SxN=0.056 neg=[0.27, 0.26, 0.06, 0.4] 24.7s
+[x|instance|infonce|p0.9|d4|s0] animal_xbg=0.524 conflict=0.772 SxN=0.124 neg=[0.27, 0.26, 0.06, 0.4] 26.0s
+[x|instance|locrl_inf|p0.9|d3|s0] animal_xbg=0.651 conflict=0.843 SxN=0.074 neg=[0.27, 0.26, 0.06, 0.4] 24.5s
+[x|instance|locrl_inf|p0.9|d3|s1] animal_xbg=0.503 conflict=0.583 SxN=0.142 neg=[0.27, 0.26, 0.06, 0.4] 23.7s
+[x|instance|locrl_inf|p0.9|d3|s2] animal_xbg=0.470 conflict=0.332 SxN=0.095 neg=[0.27, 0.26, 0.06, 0.4] 23.9s
+[x|instance|locrl_inf|p0.9|d4|s2] animal_xbg=0.486 conflict=0.472 SxN=0.240 neg=[0.27, 0.26, 0.06, 0.4] 24.1s
+[x|instance|locrl_inf|p0.9|d4|s1] animal_xbg=0.605 conflict=0.774 SxN=0.071 neg=[0.27, 0.26, 0.06, 0.4] 25.3s
+[x|instance|locrl_t0.5|p0.9|d4|s2] animal_xbg=0.275 conflict=0.448 SxN=0.566 neg=[0.46, 0.23, 0.06, 0.25] 26.7s
+[x|instance|locrl_t0.5|p0.9|d4|s1] animal_xbg=0.045 conflict=0.106 SxN=0.704 neg=[0.46, 0.24, 0.06, 0.24] 28.1s
+[x|instance|locrl_t0.125|p0.9|d3|s0] animal_xbg=0.480 conflict=0.505 SxN=0.102 neg=[0.7, 0.17, 0.05, 0.08] 26.4s
+[x|instance|locrl_inf|p0.9|d4|s0] animal_xbg=0.509 conflict=0.742 SxN=0.156 neg=[0.27, 0.26, 0.06, 0.4] 30.0s
+[x|instance|locrl_t0.125|p0.9|d3|s2] animal_xbg=0.233 conflict=0.402 SxN=0.529 neg=[0.74, 0.14, 0.05, 0.07] 26.1s
+[x|instance|locrl_t0.125|p0.9|d3|s1] animal_xbg=0.404 conflict=0.381 SxN=0.254 neg=[0.73, 0.15, 0.05, 0.06] 26.3s
+[x|instance|locrl_t0.5|p0.9|d3|s1] animal_xbg=0.325 conflict=0.550 SxN=0.224 neg=[0.46, 0.24, 0.06, 0.24] 31.0s
+[x|instance|locrl_t0.125|p0.9|d4|s0] animal_xbg=0.172 conflict=0.369 SxN=0.673 neg=[0.7, 0.17, 0.05, 0.08] 26.8s
+[x|instance|locrl_t0.5|p0.9|d3|s0] animal_xbg=0.180 conflict=0.287 SxN=0.547 neg=[0.44, 0.24, 0.06, 0.26] 33.0s
+[x|instance|locrl_t0.5|p0.9|d4|s0] animal_xbg=0.077 conflict=0.212 SxN=0.783 neg=[0.44, 0.24, 0.06, 0.26] 35.3s
+[x|instance|locrl_t0.125|p0.9|d4|s2] animal_xbg=0.397 conflict=0.605 SxN=0.353 neg=[0.74, 0.14, 0.05, 0.07] 30.3s
+[x|instance|locrl_t0.03125|p0.9|d3|s0] animal_xbg=0.351 conflict=0.378 SxN=0.317 neg=[0.96, 0.03, 0.01, 0.0] 25.7s
+[x|instance|locrl_t0.5|p0.9|d3|s2] animal_xbg=0.391 conflict=0.537 SxN=0.058 neg=[0.46, 0.23, 0.06, 0.25] 39.3s
+[x|instance|infonce|p0.95|d3|s1] animal_xbg=0.338 conflict=0.111 SxN=0.201 neg=[0.3, 0.24, 0.03, 0.42] 20.0s
+[x|instance|locrl_t0.03125|p0.9|d3|s2] animal_xbg=0.378 conflict=0.367 SxN=0.243 neg=[0.97, 0.02, 0.01, 0.0] 25.7s
+[x|instance|locrl_t0.03125|p0.9|d4|s0] animal_xbg=0.346 conflict=0.369 SxN=0.375 neg=[0.96, 0.03, 0.01, 0.0] 26.3s
+[x|instance|locrl_t0.03125|p0.9|d3|s1] animal_xbg=0.324 conflict=0.336 SxN=0.224 neg=[0.97, 0.02, 0.01, 0.0] 26.9s
+[x|instance|bg_oracle|p0.9|d3|s0] animal_xbg=0.525 conflict=0.834 SxN=0.105 neg=[0.54, 0.46, 0.0, 0.0] 25.7s
+[x|instance|locrl_t0.03125|p0.9|d4|s1] animal_xbg=0.330 conflict=0.270 SxN=0.228 neg=[0.97, 0.02, 0.01, 0.0] 27.1s
+[x|instance|infonce|p0.95|d3|s2] animal_xbg=0.455 conflict=0.307 SxN=0.113 neg=[0.3, 0.24, 0.03, 0.42] 20.7s
+[x|instance|infonce|p0.95|d4|s1] animal_xbg=0.409 conflict=0.375 SxN=0.151 neg=[0.3, 0.24, 0.03, 0.42] 19.8s
+[x|instance|infonce|p0.95|d4|s0] animal_xbg=0.400 conflict=0.441 SxN=0.124 neg=[0.3, 0.24, 0.03, 0.42] 20.0s
+[x|instance|bg_oracle|p0.9|d3|s1] animal_xbg=0.382 conflict=0.618 SxN=0.226 neg=[0.54, 0.46, 0.0, 0.0] 25.8s
+[x|instance|bg_oracle|p0.9|d3|s2] animal_xbg=0.410 conflict=0.433 SxN=0.112 neg=[0.54, 0.46, 0.0, 0.0] 25.3s
+[x|instance|locrl_t0.03125|p0.9|d4|s2] animal_xbg=0.405 conflict=0.364 SxN=0.129 neg=[0.97, 0.02, 0.01, 0.0] 27.3s
+[x|instance|infonce|p0.95|d4|s2] animal_xbg=0.416 conflict=0.406 SxN=0.071 neg=[0.3, 0.24, 0.03, 0.42] 20.0s
+[x|instance|bg_oracle|p0.9|d4|s1] animal_xbg=0.442 conflict=0.678 SxN=0.265 neg=[0.54, 0.46, 0.0, 0.0] 25.5s
+[x|instance|infonce|p0.95|d3|s0] animal_xbg=0.541 conflict=0.833 SxN=0.085 neg=[0.3, 0.24, 0.03, 0.42] 25.4s
+[x|instance|bg_oracle|p0.9|d4|s0] animal_xbg=0.292 conflict=0.532 SxN=0.394 neg=[0.54, 0.46, 0.0, 0.0] 28.1s
+[x|instance|locrl_t0.125|p0.9|d4|s1] animal_xbg=0.268 conflict=0.385 SxN=0.620 neg=[0.73, 0.15, 0.05, 0.06] 39.5s
+[x|instance|bg_oracle|p0.9|d4|s2] animal_xbg=0.395 conflict=0.806 SxN=0.376 neg=[0.54, 0.46, 0.0, 0.0] 28.2s
+[x|instance|locrl_inf|p0.95|d3|s0] animal_xbg=0.675 conflict=0.868 SxN=0.082 neg=[0.3, 0.24, 0.03, 0.42] 23.8s
+[x|instance|locrl_inf|p0.95|d3|s2] animal_xbg=0.409 conflict=0.405 SxN=0.108 neg=[0.3, 0.24, 0.03, 0.42] 23.9s
+[x|instance|locrl_inf|p0.95|d4|s1] animal_xbg=0.415 conflict=0.435 SxN=0.125 neg=[0.3, 0.24, 0.03, 0.42] 25.0s
+[x|instance|locrl_inf|p0.95|d4|s2] animal_xbg=0.344 conflict=0.211 SxN=0.133 neg=[0.3, 0.24, 0.03, 0.42] 24.0s
+[x|instance|locrl_inf|p0.95|d4|s0] animal_xbg=0.388 conflict=0.437 SxN=0.112 neg=[0.3, 0.24, 0.03, 0.42] 25.9s
+[x|instance|locrl_inf|p0.95|d3|s1] animal_xbg=0.495 conflict=0.242 SxN=0.168 neg=[0.3, 0.24, 0.03, 0.42] 29.7s
+[x|instance|locrl_t0.5|p0.95|d3|s0] animal_xbg=0.430 conflict=0.561 SxN=0.226 neg=[0.48, 0.22, 0.03, 0.27] 27.4s
+[x|instance|locrl_t0.5|p0.95|d3|s2] animal_xbg=0.338 conflict=0.559 SxN=0.022 neg=[0.5, 0.2, 0.03, 0.26] 26.2s
+[x|instance|locrl_t0.5|p0.95|d3|s1] animal_xbg=0.345 conflict=0.572 SxN=0.107 neg=[0.5, 0.21, 0.03, 0.25] 27.9s
+[x|instance|locrl_t0.5|p0.95|d4|s1] animal_xbg=0.220 conflict=0.417 SxN=0.554 neg=[0.5, 0.21, 0.03, 0.25] 28.4s
+[x|instance|locrl_t0.125|p0.95|d3|s2] animal_xbg=0.410 conflict=0.537 SxN=0.112 neg=[0.78, 0.11, 0.03, 0.08] 25.5s
+[x|instance|locrl_t0.125|p0.95|d4|s0] animal_xbg=0.057 conflict=0.017 SxN=0.765 neg=[0.74, 0.14, 0.03, 0.09] 26.4s
+[x|instance|bg_oracle|p0.95|d3|s0] animal_xbg=0.412 conflict=0.667 SxN=0.269 neg=[0.6, 0.4, 0.0, 0.0] 24.6s
+[x|instance|locrl_t0.5|p0.95|d4|s0] animal_xbg=0.376 conflict=0.598 SxN=0.339 neg=[0.48, 0.22, 0.03, 0.27] 35.1s
+[x|instance|locrl_t0.125|p0.95|d4|s2] animal_xbg=0.155 conflict=0.348 SxN=0.677 neg=[0.78, 0.11, 0.03, 0.08] 26.6s
+[x|instance|infonce|p0.99|d3|s2] animal_xbg=0.341 conflict=0.237 SxN=0.162 neg=[0.33, 0.23, 0.01, 0.44] 19.7s
+[x|instance|locrl_t0.03125|p0.95|d3|s0] animal_xbg=0.440 conflict=0.434 SxN=0.073 neg=[0.97, 0.03, 0.01, 0.0] 26.6s
+[x|instance|locrl_t0.03125|p0.95|d4|s1] animal_xbg=0.380 conflict=0.309 SxN=0.125 neg=[0.97, 0.02, 0.01, 0.0] 26.2s
+[x|instance|bg_oracle|p0.95|d4|s0] animal_xbg=0.338 conflict=0.594 SxN=0.382 neg=[0.6, 0.4, 0.0, 0.0] 25.1s
+[x|instance|locrl_t0.03125|p0.95|d4|s2] animal_xbg=0.320 conflict=0.304 SxN=0.343 neg=[0.98, 0.02, 0.01, 0.0] 26.4s
+[x|instance|locrl_t0.03125|p0.95|d3|s2] animal_xbg=0.391 conflict=0.459 SxN=0.270 neg=[0.98, 0.02, 0.01, 0.0] 26.6s
+[x|instance|locrl_t0.03125|p0.95|d3|s1] animal_xbg=0.341 conflict=0.297 SxN=0.252 neg=[0.97, 0.02, 0.01, 0.0] 26.7s
+[x|instance|bg_oracle|p0.95|d3|s1] animal_xbg=0.382 conflict=0.627 SxN=0.167 neg=[0.6, 0.4, 0.0, 0.0] 26.3s
+[x|instance|locrl_t0.125|p0.95|d3|s0] animal_xbg=0.350 conflict=0.370 SxN=0.308 neg=[0.74, 0.14, 0.03, 0.09] 31.7s
+[x|instance|locrl_t0.03125|p0.95|d4|s0] animal_xbg=0.369 conflict=0.294 SxN=0.253 neg=[0.97, 0.03, 0.01, 0.0] 28.2s
+[x|instance|bg_oracle|p0.95|d3|s2] animal_xbg=0.397 conflict=0.662 SxN=0.109 neg=[0.6, 0.4, 0.0, 0.0] 27.3s
+[x|instance|infonce|p0.99|d4|s0] animal_xbg=0.423 conflict=0.300 SxN=0.076 neg=[0.33, 0.23, 0.01, 0.44] 19.2s
+[x|instance|locrl_t0.5|p0.95|d4|s2] animal_xbg=0.238 conflict=0.416 SxN=0.499 neg=[0.5, 0.2, 0.03, 0.26] 33.9s
+[x|instance|bg_oracle|p0.95|d4|s2] animal_xbg=0.301 conflict=0.378 SxN=0.399 neg=[0.6, 0.4, 0.0, 0.0] 27.0s
+[x|instance|locrl_t0.125|p0.95|d4|s1] animal_xbg=0.225 conflict=0.316 SxN=0.480 neg=[0.77, 0.13, 0.03, 0.07] 31.5s
+[x|instance|infonce|p0.99|d3|s1] animal_xbg=0.653 conflict=0.609 SxN=0.077 neg=[0.33, 0.23, 0.01, 0.44] 25.3s
+[x|instance|infonce|p0.99|d4|s2] animal_xbg=0.439 conflict=0.387 SxN=0.098 neg=[0.33, 0.23, 0.01, 0.44] 19.9s
+[x|instance|infonce|p0.99|d3|s0] animal_xbg=0.465 conflict=0.212 SxN=0.292 neg=[0.33, 0.23, 0.01, 0.44] 29.2s
+[x|instance|infonce|p0.99|d4|s1] animal_xbg=0.396 conflict=0.468 SxN=0.120 neg=[0.33, 0.23, 0.01, 0.44] 21.8s
+[x|instance|bg_oracle|p0.95|d4|s1] animal_xbg=0.306 conflict=0.531 SxN=0.286 neg=[0.6, 0.4, 0.0, 0.0] 33.3s
+[x|instance|locrl_t0.125|p0.95|d3|s1] animal_xbg=0.253 conflict=0.043 SxN=0.283 neg=[0.77, 0.13, 0.03, 0.07] 39.4s
+[x|instance|locrl_inf|p0.99|d3|s0] animal_xbg=0.272 conflict=0.138 SxN=0.309 neg=[0.33, 0.23, 0.01, 0.44] 24.8s
+[x|instance|locrl_inf|p0.99|d3|s1] animal_xbg=0.572 conflict=0.233 SxN=0.073 neg=[0.33, 0.23, 0.01, 0.44] 25.5s
+[x|instance|locrl_inf|p0.99|d4|s0] animal_xbg=0.463 conflict=0.257 SxN=0.061 neg=[0.33, 0.23, 0.01, 0.44] 24.5s
+[x|instance|locrl_inf|p0.99|d3|s2] animal_xbg=0.489 conflict=0.414 SxN=0.084 neg=[0.33, 0.23, 0.01, 0.44] 25.4s
+[x|instance|locrl_inf|p0.99|d4|s1] animal_xbg=0.452 conflict=0.357 SxN=0.101 neg=[0.33, 0.23, 0.01, 0.44] 25.6s
+[x|instance|locrl_inf|p0.99|d4|s2] animal_xbg=0.348 conflict=0.332 SxN=0.125 neg=[0.33, 0.23, 0.01, 0.44] 27.0s
+[x|instance|locrl_t0.5|p0.99|d3|s0] animal_xbg=0.254 conflict=0.228 SxN=0.360 neg=[0.52, 0.2, 0.01, 0.28] 25.5s
+[x|instance|locrl_t0.5|p0.99|d3|s2] animal_xbg=0.405 conflict=0.667 SxN=0.021 neg=[0.54, 0.18, 0.01, 0.27] 25.7s
+[x|instance|locrl_t0.5|p0.99|d3|s1] animal_xbg=0.393 conflict=0.001 SxN=0.046 neg=[0.54, 0.19, 0.01, 0.26] 26.0s
+[x|instance|locrl_t0.125|p0.99|d3|s2] animal_xbg=0.370 conflict=0.476 SxN=0.095 neg=[0.82, 0.09, 0.01, 0.08] 25.7s
+[x|instance|locrl_t0.5|p0.99|d4|s2] animal_xbg=0.239 conflict=0.332 SxN=0.486 neg=[0.54, 0.18, 0.01, 0.27] 26.6s
+[x|instance|locrl_t0.125|p0.99|d3|s1] animal_xbg=0.330 conflict=0.035 SxN=0.041 neg=[0.82, 0.1, 0.01, 0.07] 26.2s
+[x|instance|locrl_t0.03125|p0.99|d3|s0] animal_xbg=0.397 conflict=0.332 SxN=0.067 neg=[0.97, 0.02, 0.0, 0.0] 25.4s
+[x|instance|locrl_t0.125|p0.99|d3|s0] animal_xbg=0.379 conflict=0.339 SxN=0.019 neg=[0.78, 0.12, 0.01, 0.09] 26.6s
+[x|instance|locrl_t0.125|p0.99|d4|s0] animal_xbg=0.014 conflict=0.113 SxN=0.743 neg=[0.78, 0.12, 0.01, 0.09] 26.7s
+[x|instance|locrl_t0.125|p0.99|d4|s1] animal_xbg=0.138 conflict=0.333 SxN=0.737 neg=[0.82, 0.1, 0.01, 0.07] 26.8s
+[x|instance|locrl_t0.03125|p0.99|d3|s1] animal_xbg=0.369 conflict=0.001 SxN=0.057 neg=[0.98, 0.01, 0.0, 0.0] 26.0s
+[x|instance|locrl_t0.125|p0.99|d4|s2] animal_xbg=0.190 conflict=0.142 SxN=0.679 neg=[0.82, 0.09, 0.01, 0.08] 27.3s
+[x|instance|locrl_t0.5|p0.99|d4|s1] animal_xbg=0.207 conflict=0.000 SxN=0.563 neg=[0.54, 0.19, 0.01, 0.26] 28.5s
+[x|instance|locrl_t0.03125|p0.99|d4|s0] animal_xbg=0.321 conflict=0.452 SxN=0.439 neg=[0.97, 0.02, 0.0, 0.0] 26.5s
+[x|instance|locrl_t0.03125|p0.99|d4|s1] animal_xbg=0.352 conflict=0.337 SxN=0.371 neg=[0.98, 0.01, 0.0, 0.0] 26.6s
+[x|instance|locrl_t0.03125|p0.99|d3|s2] animal_xbg=0.321 conflict=0.393 SxN=0.098 neg=[0.98, 0.01, 0.0, 0.0] 27.4s
+[x|instance|bg_oracle|p0.99|d3|s1] animal_xbg=0.381 conflict=0.541 SxN=0.116 neg=[0.65, 0.35, 0.0, 0.0] 26.5s
+[none|instance|infonce|p0.5|d3|s2] animal_xbg=0.665 conflict=0.901 SxN=0.076 neg=[0.17, 0.33, 0.17, 0.33] 19.9s
+[x|instance|bg_oracle|p0.99|d4|s0] animal_xbg=0.373 conflict=0.528 SxN=0.372 neg=[0.65, 0.35, 0.0, 0.0] 25.8s
+[x|instance|bg_oracle|p0.99|d3|s0] animal_xbg=0.499 conflict=0.490 SxN=0.294 neg=[0.65, 0.35, 0.0, 0.0] 28.2s
+[x|instance|bg_oracle|p0.99|d3|s2] animal_xbg=0.383 conflict=0.493 SxN=0.088 neg=[0.65, 0.35, 0.0, 0.0] 28.1s
+[x|instance|locrl_t0.5|p0.99|d4|s0] animal_xbg=0.377 conflict=0.515 SxN=0.411 neg=[0.52, 0.2, 0.01, 0.28] 34.3s
+[none|instance|infonce|p0.5|d4|s0] animal_xbg=0.407 conflict=0.763 SxN=0.258 neg=[0.17, 0.33, 0.17, 0.33] 19.9s
+[none|instance|infonce|p0.5|d3|s0] animal_xbg=0.576 conflict=0.879 SxN=0.211 neg=[0.17, 0.33, 0.17, 0.33] 25.2s
+[none|instance|infonce|p0.5|d4|s1] animal_xbg=0.405 conflict=0.772 SxN=0.240 neg=[0.17, 0.33, 0.17, 0.33] 22.1s
+[none|instance|infonce|p0.5|d4|s2] animal_xbg=0.363 conflict=0.677 SxN=0.318 neg=[0.17, 0.33, 0.17, 0.33] 23.0s
+[x|instance|locrl_t0.03125|p0.99|d4|s2] animal_xbg=0.460 conflict=0.533 SxN=0.424 neg=[0.98, 0.01, 0.0, 0.0] 35.3s
+[none|instance|infonce|p0.5|d3|s1] animal_xbg=0.431 conflict=0.782 SxN=0.271 neg=[0.17, 0.33, 0.17, 0.33] 29.0s
+[none|instance|locrl_inf|p0.5|d3|s0] animal_xbg=0.597 conflict=0.890 SxN=0.182 neg=[0.17, 0.33, 0.17, 0.33] 25.0s
+[x|instance|bg_oracle|p0.99|d4|s2] animal_xbg=0.188 conflict=0.082 SxN=0.699 neg=[0.65, 0.35, 0.0, 0.0] 34.7s
+[none|instance|locrl_inf|p0.5|d3|s1] animal_xbg=0.454 conflict=0.803 SxN=0.268 neg=[0.17, 0.33, 0.17, 0.33] 23.9s
+[none|instance|locrl_inf|p0.5|d3|s2] animal_xbg=0.553 conflict=0.840 SxN=0.098 neg=[0.17, 0.33, 0.17, 0.33] 23.3s
+[x|instance|bg_oracle|p0.99|d4|s1] animal_xbg=0.342 conflict=0.180 SxN=0.245 neg=[0.65, 0.35, 0.0, 0.0] 40.1s
+[none|instance|locrl_inf|p0.5|d4|s0] animal_xbg=0.583 conflict=0.881 SxN=0.196 neg=[0.17, 0.33, 0.17, 0.33] 23.9s
+[none|instance|locrl_inf|p0.5|d4|s1] animal_xbg=0.474 conflict=0.831 SxN=0.281 neg=[0.17, 0.33, 0.17, 0.33] 24.0s
+[none|instance|locrl_t0.5|p0.5|d3|s2] animal_xbg=0.015 conflict=0.607 SxN=0.957 neg=[0.3, 0.34, 0.16, 0.2] 25.5s
+[none|instance|locrl_t0.5|p0.5|d3|s0] animal_xbg=0.036 conflict=0.412 SxN=0.890 neg=[0.3, 0.32, 0.18, 0.21] 25.9s
+[none|instance|locrl_t0.5|p0.5|d4|s0] animal_xbg=0.024 conflict=0.382 SxN=0.871 neg=[0.3, 0.32, 0.18, 0.21] 27.1s
+[none|instance|locrl_inf|p0.5|d4|s2] animal_xbg=0.515 conflict=0.811 SxN=0.149 neg=[0.17, 0.33, 0.17, 0.33] 27.8s
+[none|instance|locrl_t0.5|p0.5|d3|s1] animal_xbg=0.021 conflict=0.458 SxN=0.904 neg=[0.3, 0.35, 0.16, 0.2] 27.6s
+[none|instance|locrl_t0.5|p0.5|d4|s2] animal_xbg=0.032 conflict=0.603 SxN=0.912 neg=[0.3, 0.34, 0.16, 0.2] 26.8s
+[none|instance|locrl_t0.5|p0.5|d4|s1] animal_xbg=0.023 conflict=0.438 SxN=0.903 neg=[0.3, 0.35, 0.16, 0.2] 27.1s
+[none|instance|locrl_t0.125|p0.5|d3|s2] animal_xbg=0.349 conflict=0.357 SxN=0.255 neg=[0.59, 0.25, 0.1, 0.06] 26.4s
+[none|instance|locrl_t0.125|p0.5|d3|s1] animal_xbg=0.404 conflict=0.451 SxN=0.092 neg=[0.59, 0.25, 0.1, 0.05] 27.1s
+[none|instance|locrl_t0.125|p0.5|d4|s1] animal_xbg=0.309 conflict=0.412 SxN=0.476 neg=[0.59, 0.25, 0.1, 0.05] 26.2s
+[none|instance|locrl_t0.03125|p0.5|d3|s1] animal_xbg=0.312 conflict=0.405 SxN=0.263 neg=[0.94, 0.05, 0.01, 0.0] 26.2s
+[none|instance|locrl_t0.03125|p0.5|d3|s2] animal_xbg=0.332 conflict=0.369 SxN=0.405 neg=[0.94, 0.05, 0.01, 0.0] 26.0s
+[none|instance|locrl_t0.125|p0.5|d4|s2] animal_xbg=0.221 conflict=0.446 SxN=0.662 neg=[0.59, 0.25, 0.1, 0.06] 28.2s
+[none|instance|locrl_t0.125|p0.5|d4|s0] animal_xbg=0.265 conflict=0.430 SxN=0.600 neg=[0.59, 0.22, 0.13, 0.06] 29.0s
+[none|instance|locrl_t0.03125|p0.5|d3|s0] animal_xbg=0.344 conflict=0.388 SxN=0.417 neg=[0.94, 0.04, 0.02, 0.0] 27.6s
+[none|instance|bg_oracle|p0.5|d3|s0] animal_xbg=0.796 conflict=0.943 SxN=0.054 neg=[0.33, 0.67, 0.0, 0.0] 25.6s
+[none|instance|locrl_t0.125|p0.5|d3|s0] animal_xbg=0.438 conflict=0.537 SxN=0.145 neg=[0.59, 0.22, 0.13, 0.06] 32.0s
+[none|instance|infonce|p0.95|d3|s0] animal_xbg=0.470 conflict=0.619 SxN=0.121 neg=[0.3, 0.24, 0.03, 0.42] 19.7s
+[none|instance|locrl_t0.03125|p0.5|d4|s0] animal_xbg=0.331 conflict=0.361 SxN=0.385 neg=[0.94, 0.04, 0.02, 0.0] 28.2s
+[none|instance|locrl_t0.03125|p0.5|d4|s1] animal_xbg=0.412 conflict=0.338 SxN=0.219 neg=[0.94, 0.05, 0.01, 0.0] 27.9s
+[none|instance|bg_oracle|p0.5|d3|s2] animal_xbg=0.438 conflict=0.696 SxN=0.435 neg=[0.33, 0.67, 0.0, 0.0] 27.3s
+[none|instance|bg_oracle|p0.5|d4|s0] animal_xbg=0.828 conflict=0.939 SxN=0.044 neg=[0.33, 0.67, 0.0, 0.0] 28.2s
+[none|instance|infonce|p0.95|d3|s2] animal_xbg=0.507 conflict=0.724 SxN=0.085 neg=[0.3, 0.24, 0.03, 0.42] 19.9s
+[none|instance|infonce|p0.95|d4|s0] animal_xbg=0.432 conflict=0.534 SxN=0.136 neg=[0.3, 0.24, 0.03, 0.42] 19.5s
+[none|instance|locrl_t0.03125|p0.5|d4|s2] animal_xbg=0.350 conflict=0.371 SxN=0.377 neg=[0.94, 0.05, 0.01, 0.0] 33.3s
+[none|instance|infonce|p0.95|d4|s1] animal_xbg=0.395 conflict=0.381 SxN=0.158 neg=[0.3, 0.24, 0.03, 0.42] 20.6s
+[none|instance|bg_oracle|p0.5|d4|s2] animal_xbg=0.801 conflict=0.963 SxN=0.085 neg=[0.33, 0.67, 0.0, 0.0] 28.5s
+[none|instance|bg_oracle|p0.5|d3|s1] animal_xbg=0.650 conflict=0.843 SxN=0.196 neg=[0.33, 0.67, 0.0, 0.0] 32.6s
+[none|instance|infonce|p0.95|d3|s1] animal_xbg=0.680 conflict=0.706 SxN=0.125 neg=[0.3, 0.24, 0.03, 0.42] 26.0s
+[none|instance|infonce|p0.95|d4|s2] animal_xbg=0.451 conflict=0.331 SxN=0.155 neg=[0.3, 0.24, 0.03, 0.42] 22.4s
+[none|instance|locrl_inf|p0.95|d3|s0] animal_xbg=0.574 conflict=0.758 SxN=0.070 neg=[0.3, 0.24, 0.03, 0.42] 23.7s
+[none|instance|bg_oracle|p0.5|d4|s1] animal_xbg=0.385 conflict=0.730 SxN=0.436 neg=[0.33, 0.67, 0.0, 0.0] 33.7s
+[none|instance|locrl_inf|p0.95|d3|s2] animal_xbg=0.417 conflict=0.429 SxN=0.115 neg=[0.3, 0.24, 0.03, 0.42] 23.6s
+[none|instance|locrl_inf|p0.95|d3|s1] animal_xbg=0.491 conflict=0.402 SxN=0.074 neg=[0.3, 0.24, 0.03, 0.42] 23.9s
+[none|instance|locrl_inf|p0.95|d4|s0] animal_xbg=0.358 conflict=0.393 SxN=0.114 neg=[0.3, 0.24, 0.03, 0.42] 24.5s
+[none|instance|locrl_inf|p0.95|d4|s2] animal_xbg=0.379 conflict=0.266 SxN=0.121 neg=[0.3, 0.24, 0.03, 0.42] 25.8s
+[none|instance|locrl_t0.5|p0.95|d3|s0] animal_xbg=0.228 conflict=0.037 SxN=0.452 neg=[0.48, 0.21, 0.04, 0.27] 26.2s
+[none|instance|locrl_inf|p0.95|d4|s1] animal_xbg=0.382 conflict=0.418 SxN=0.134 neg=[0.3, 0.24, 0.03, 0.42] 26.6s
+[none|instance|locrl_t0.5|p0.95|d3|s2] animal_xbg=0.383 conflict=0.605 SxN=0.011 neg=[0.5, 0.21, 0.03, 0.26] 26.2s
+[none|instance|locrl_t0.5|p0.95|d3|s1] animal_xbg=0.346 conflict=0.173 SxN=0.108 neg=[0.5, 0.22, 0.03, 0.25] 26.4s
+[none|instance|locrl_t0.5|p0.95|d4|s0] animal_xbg=0.390 conflict=0.522 SxN=0.324 neg=[0.48, 0.21, 0.04, 0.27] 26.9s
+[none|instance|locrl_t0.5|p0.95|d4|s1] animal_xbg=0.221 conflict=0.077 SxN=0.547 neg=[0.5, 0.22, 0.03, 0.25] 26.8s
+[none|instance|locrl_t0.125|p0.95|d3|s0] animal_xbg=0.466 conflict=0.627 SxN=0.116 neg=[0.75, 0.13, 0.03, 0.09] 25.6s
+[none|instance|locrl_t0.125|p0.95|d3|s2] animal_xbg=0.358 conflict=0.585 SxN=0.039 neg=[0.78, 0.12, 0.03, 0.07] 25.7s
+[none|instance|locrl_t0.5|p0.95|d4|s2] animal_xbg=0.299 conflict=0.580 SxN=0.489 neg=[0.5, 0.21, 0.03, 0.26] 26.4s
+[none|instance|locrl_t0.125|p0.95|d3|s1] animal_xbg=0.447 conflict=0.667 SxN=0.090 neg=[0.77, 0.14, 0.03, 0.07] 26.4s
+[none|instance|locrl_t0.125|p0.95|d4|s0] animal_xbg=0.079 conflict=0.118 SxN=0.776 neg=[0.75, 0.13, 0.03, 0.09] 26.0s
+[none|instance|locrl_t0.125|p0.95|d4|s1] animal_xbg=0.261 conflict=0.322 SxN=0.435 neg=[0.77, 0.14, 0.03, 0.07] 26.0s
+[none|instance|locrl_t0.03125|p0.95|d3|s0] animal_xbg=0.338 conflict=0.301 SxN=0.364 neg=[0.97, 0.02, 0.01, 0.0] 25.5s
+[none|instance|locrl_t0.03125|p0.95|d3|s1] animal_xbg=0.379 conflict=0.359 SxN=0.163 neg=[0.97, 0.03, 0.0, 0.0] 25.8s
+[none|instance|locrl_t0.03125|p0.95|d3|s2] animal_xbg=0.359 conflict=0.467 SxN=0.419 neg=[0.97, 0.02, 0.0, 0.0] 25.6s
+[none|instance|locrl_t0.125|p0.95|d4|s2] animal_xbg=0.077 conflict=0.313 SxN=0.789 neg=[0.78, 0.12, 0.03, 0.07] 27.6s
+[none|instance|locrl_t0.03125|p0.95|d4|s0] animal_xbg=0.399 conflict=0.397 SxN=0.243 neg=[0.97, 0.02, 0.01, 0.0] 25.1s
+[none|instance|locrl_t0.03125|p0.95|d4|s2] animal_xbg=0.336 conflict=0.387 SxN=0.318 neg=[0.97, 0.02, 0.0, 0.0] 24.1s
+[none|instance|locrl_t0.03125|p0.95|d4|s1] animal_xbg=0.362 conflict=0.345 SxN=0.207 neg=[0.97, 0.03, 0.0, 0.0] 24.3s
+[none|instance|bg_oracle|p0.95|d3|s2] animal_xbg=0.479 conflict=0.786 SxN=0.081 neg=[0.6, 0.4, 0.0, 0.0] 22.9s
+[none|instance|bg_oracle|p0.95|d3|s0] animal_xbg=0.328 conflict=0.228 SxN=0.301 neg=[0.6, 0.4, 0.0, 0.0] 24.2s
+[none|instance|bg_oracle|p0.95|d4|s0] animal_xbg=0.325 conflict=0.443 SxN=0.463 neg=[0.6, 0.4, 0.0, 0.0] 22.7s
+[none|instance|bg_oracle|p0.95|d4|s1] animal_xbg=0.376 conflict=0.653 SxN=0.327 neg=[0.6, 0.4, 0.0, 0.0] 23.8s
+[none|instance|bg_oracle|p0.95|d3|s1] animal_xbg=0.369 conflict=0.632 SxN=0.151 neg=[0.6, 0.4, 0.0, 0.0] 25.2s
+[none|instance|bg_oracle|p0.95|d4|s2] animal_xbg=0.293 conflict=0.360 SxN=0.391 neg=[0.6, 0.4, 0.0, 0.0] 25.1s
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:131: UserWarning: Glyph 44368 (\N{HANGUL SYLLABLE GYO}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=(0, 0.03, 1, 1))
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:131: UserWarning: Glyph 52264 (\N{HANGUL SYLLABLE CA}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=(0, 0.03, 1, 1))
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:131: UserWarning: Glyph 48176 (\N{HANGUL SYLLABLE BAE}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=(0, 0.03, 1, 1))
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:131: UserWarning: Glyph 44221 (\N{HANGUL SYLLABLE GYEONG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=(0, 0.03, 1, 1))
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:132: UserWarning: Glyph 44368 (\N{HANGUL SYLLABLE GYO}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:132: UserWarning: Glyph 52264 (\N{HANGUL SYLLABLE CA}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:132: UserWarning: Glyph 48176 (\N{HANGUL SYLLABLE BAE}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:132: UserWarning: Glyph 44221 (\N{HANGUL SYLLABLE GYEONG}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:132: UserWarning: Glyph 49464 (\N{HANGUL SYLLABLE SE}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:132: UserWarning: Glyph 47196 (\N{HANGUL SYLLABLE RO}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:132: UserWarning: Glyph 52629 (\N{HANGUL SYLLABLE CUG}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:132: UserWarning: Glyph 48169 (\N{HANGUL SYLLABLE BANG}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:132: UserWarning: Glyph 54693 (\N{HANGUL SYLLABLE HYANG}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:132: UserWarning: Glyph 49324 (\N{HANGUL SYLLABLE SA}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:132: UserWarning: Glyph 47561 (\N{HANGUL SYLLABLE MAG}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:132: UserWarning: Glyph 50948 (\N{HANGUL SYLLABLE WI}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:132: UserWarning: Glyph 44032 (\N{HANGUL SYLLABLE GA}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:132: UserWarning: Glyph 44618 (\N{HANGUL SYLLABLE GIP}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:132: UserWarning: Glyph 51060 (\N{HANGUL SYLLABLE I}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:132: UserWarning: Glyph 46041 (\N{HANGUL SYLLABLE DONG}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:132: UserWarning: Glyph 47932 (\N{HANGUL SYLLABLE MUL}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:132: UserWarning: Glyph 51452 (\N{HANGUL SYLLABLE JU}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:132: UserWarning: Glyph 54952 (\N{HANGUL SYLLABLE HYO}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:132: UserWarning: Glyph 44284 (\N{HANGUL SYLLABLE GWA}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:132: UserWarning: Glyph 54217 (\N{HANGUL SYLLABLE PYEONG}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:132: UserWarning: Glyph 47732 (\N{HANGUL SYLLABLE MYEON}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:132: UserWarning: Glyph 49353 (\N{HANGUL SYLLABLE SAEG}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:132: UserWarning: Glyph 49548 (\N{HANGUL SYLLABLE SO}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:132: UserWarning: Glyph 54028 (\N{HANGUL SYLLABLE PA}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:132: UserWarning: Glyph 46993 (\N{HANGUL SYLLABLE RANG}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:132: UserWarning: Glyph 47568 (\N{HANGUL SYLLABLE MAL}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:132: UserWarning: Glyph 54889 (\N{HANGUL SYLLABLE HWANG}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:132: UserWarning: Glyph 50577 (\N{HANGUL SYLLABLE YANG}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:132: UserWarning: Glyph 52397 (\N{HANGUL SYLLABLE CEONG}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:132: UserWarning: Glyph 47197 (\N{HANGUL SYLLABLE ROG}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:132: UserWarning: Glyph 52488 (\N{HANGUL SYLLABLE CO}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:132: UserWarning: Glyph 50896 (\N{HANGUL SYLLABLE WEON}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:132: UserWarning: Glyph 44160 (\N{HANGUL SYLLABLE GEOM}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:132: UserWarning: Glyph 51008 (\N{HANGUL SYLLABLE EUN}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:132: UserWarning: Glyph 49440 (\N{HANGUL SYLLABLE SEON}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:132: UserWarning: Glyph 44057 (\N{HANGUL SYLLABLE GAT}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:132: UserWarning: Glyph 51032 (\N{HANGUL SYLLABLE YI}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:132: UserWarning: Glyph 52404 (\N{HANGUL SYLLABLE CE}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:173: UserWarning: Glyph 54200 (\N{HANGUL SYLLABLE PYEON}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:173: UserWarning: Glyph 54693 (\N{HANGUL SYLLABLE HYANG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:173: UserWarning: Glyph 45796 (\N{HANGUL SYLLABLE DA}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:173: UserWarning: Glyph 49688 (\N{HANGUL SYLLABLE SU}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:173: UserWarning: Glyph 48176 (\N{HANGUL SYLLABLE BAE}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:173: UserWarning: Glyph 44221 (\N{HANGUL SYLLABLE GYEONG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:173: UserWarning: Glyph 46041 (\N{HANGUL SYLLABLE DONG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:173: UserWarning: Glyph 47932 (\N{HANGUL SYLLABLE MUL}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:173: UserWarning: Glyph 47480 (\N{HANGUL SYLLABLE REUN}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:173: UserWarning: Glyph 51004 (\N{HANGUL SYLLABLE EU}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:173: UserWarning: Glyph 47196 (\N{HANGUL SYLLABLE RO}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:173: UserWarning: Glyph 51068 (\N{HANGUL SYLLABLE IL}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:173: UserWarning: Glyph 48152 (\N{HANGUL SYLLABLE BAN}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:173: UserWarning: Glyph 54868 (\N{HANGUL SYLLABLE HWA}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:173: UserWarning: Glyph 54617 (\N{HANGUL SYLLABLE HAG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:173: UserWarning: Glyph 49845 (\N{HANGUL SYLLABLE SEUB}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:173: UserWarning: Glyph 49548 (\N{HANGUL SYLLABLE SO}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:173: UserWarning: Glyph 51312 (\N{HANGUL SYLLABLE JO}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:173: UserWarning: Glyph 54633 (\N{HANGUL SYLLABLE HAB}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:173: UserWarning: Glyph 51221 (\N{HANGUL SYLLABLE JEONG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:173: UserWarning: Glyph 54869 (\N{HANGUL SYLLABLE HWAG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:173: UserWarning: Glyph 46020 (\N{HANGUL SYLLABLE DO}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:173: UserWarning: Glyph 51473 (\N{HANGUL SYLLABLE JUNG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:173: UserWarning: Glyph 49900 (\N{HANGUL SYLLABLE SIM}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:173: UserWarning: Glyph 48516 (\N{HANGUL SYLLABLE BUN}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:173: UserWarning: Glyph 49328 (\N{HANGUL SYLLABLE SAN}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:173: UserWarning: Glyph 49345 (\N{HANGUL SYLLABLE SANG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:173: UserWarning: Glyph 54840 (\N{HANGUL SYLLABLE HO}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:173: UserWarning: Glyph 51089 (\N{HANGUL SYLLABLE JAG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:173: UserWarning: Glyph 50857 (\N{HANGUL SYLLABLE YONG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:173: UserWarning: Glyph 48708 (\N{HANGUL SYLLABLE BI}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:173: UserWarning: Glyph 50984 (\N{HANGUL SYLLABLE YUL}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:173: UserWarning: Glyph 51060 (\N{HANGUL SYLLABLE I}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:173: UserWarning: Glyph 54217 (\N{HANGUL SYLLABLE PYEONG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:173: UserWarning: Glyph 54665 (\N{HANGUL SYLLABLE HAENG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:173: UserWarning: Glyph 49457 (\N{HANGUL SYLLABLE SEONG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:174: UserWarning: Glyph 46041 (\N{HANGUL SYLLABLE DONG}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:174: UserWarning: Glyph 47932 (\N{HANGUL SYLLABLE MUL}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:174: UserWarning: Glyph 45796 (\N{HANGUL SYLLABLE DA}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:174: UserWarning: Glyph 47480 (\N{HANGUL SYLLABLE REUN}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:174: UserWarning: Glyph 48176 (\N{HANGUL SYLLABLE BAE}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:174: UserWarning: Glyph 44221 (\N{HANGUL SYLLABLE GYEONG}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:174: UserWarning: Glyph 51004 (\N{HANGUL SYLLABLE EU}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:174: UserWarning: Glyph 47196 (\N{HANGUL SYLLABLE RO}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:174: UserWarning: Glyph 51068 (\N{HANGUL SYLLABLE IL}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:174: UserWarning: Glyph 48152 (\N{HANGUL SYLLABLE BAN}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:174: UserWarning: Glyph 54868 (\N{HANGUL SYLLABLE HWA}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:174: UserWarning: Glyph 54200 (\N{HANGUL SYLLABLE PYEON}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:174: UserWarning: Glyph 54693 (\N{HANGUL SYLLABLE HYANG}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:174: UserWarning: Glyph 49688 (\N{HANGUL SYLLABLE SU}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:174: UserWarning: Glyph 54617 (\N{HANGUL SYLLABLE HAG}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:174: UserWarning: Glyph 49845 (\N{HANGUL SYLLABLE SEUB}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:174: UserWarning: Glyph 49548 (\N{HANGUL SYLLABLE SO}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:174: UserWarning: Glyph 51312 (\N{HANGUL SYLLABLE JO}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:174: UserWarning: Glyph 54633 (\N{HANGUL SYLLABLE HAB}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:174: UserWarning: Glyph 51221 (\N{HANGUL SYLLABLE JEONG}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:174: UserWarning: Glyph 54869 (\N{HANGUL SYLLABLE HWAG}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:174: UserWarning: Glyph 46020 (\N{HANGUL SYLLABLE DO}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:174: UserWarning: Glyph 51473 (\N{HANGUL SYLLABLE JUNG}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:174: UserWarning: Glyph 49900 (\N{HANGUL SYLLABLE SIM}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:174: UserWarning: Glyph 48516 (\N{HANGUL SYLLABLE BUN}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:174: UserWarning: Glyph 49328 (\N{HANGUL SYLLABLE SAN}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:174: UserWarning: Glyph 49345 (\N{HANGUL SYLLABLE SANG}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:174: UserWarning: Glyph 54840 (\N{HANGUL SYLLABLE HO}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:174: UserWarning: Glyph 51089 (\N{HANGUL SYLLABLE JAG}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:174: UserWarning: Glyph 50857 (\N{HANGUL SYLLABLE YONG}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:174: UserWarning: Glyph 48708 (\N{HANGUL SYLLABLE BI}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:174: UserWarning: Glyph 50984 (\N{HANGUL SYLLABLE YUL}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:174: UserWarning: Glyph 51060 (\N{HANGUL SYLLABLE I}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:174: UserWarning: Glyph 54217 (\N{HANGUL SYLLABLE PYEONG}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:174: UserWarning: Glyph 54665 (\N{HANGUL SYLLABLE HAENG}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py:174: UserWarning: Glyph 49457 (\N{HANGUL SYLLABLE SEONG}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=150)
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+findfont: Font family 'NanumGothic' not found.
+findfont: Font family 'Noto Sans CJK KR' not found.
+saved /home/users/dlhwadlhwa/private/Representation_Experiments/ex2/results/ex2_runs.json  (226s)
+Traceback (most recent call last):
+  File "/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_animal_background.py", line 481, in <module>
+    main()
+  File "/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_animal_background.py", line 477, in main
+    ex2_report.build(path, args.out)
+  File "/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py", line 200, in build
+    build_viewer(data, out)
+  File "/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/ex2_report.py", line 179, in build_viewer
+    with open(os.path.join(HERE, "viewer_template.html")) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/users/dlhwadlhwa/private/Representation_Experiments/ex2/viewer_template.html'
+exit=1

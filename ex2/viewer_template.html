@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>동물×배경 임베딩 구면</title>
+<meta name="claude:search" content="합성 표현학습 실험(ex2)의 임베딩을 3D 구면과 4D 초구면(입체사영·정사영) 위에 그려 드래그로 돌려 보는 뷰어. 학습 방법(InfoNCE, LocRL, 배경 oracle), 편향 p, 차원, seed를 골라 동물·배경 조합의 점, 인자 교체 경로, 원자 방향 화살표, probe 지표를 본다. 남색 밤하늘 위 별자리 천구의처럼 생긴 embedding projector.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: an instrument for reading one experiment, exact and quiet
+   IDEA a planetarium star globe: each observation is a star on a night sphere turned by hand
+   PICTURE the live 3D sphere / 4D stereographic globe with samples, swap paths and atom arrows
+   COLOUR navy night #0b1433 in both themes, ink #e8ecf7, animals blue/orange/aqua, backgrounds green/magenta, accent yellow #f7e463
+   TYPE Red Hat Display 800 + Red Hat Text, Noto Sans KR for Hangul
+   LAYOUT laptop: globe left, controls right, readouts in three columns, sweep chart; phone: title, globe, controls, readouts */
+:root{color-scheme:dark;--bg:#0b1433;--bg2:#111c42;--line:#26325c;--ink:#e8ecf7;--mute:#97a3c4;--acc:#f7e463;--s:#8ea0d6;--n:#4b5b8f}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Red Hat Text","Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Red Hat Display","Noto Sans KR",system-ui,sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,4.4vw,48px)}
+h2{font-size:22px;margin-bottom:12px}
+h3{font-size:15px;font-weight:700;margin:0 0 8px;color:var(--ink)}
+p{margin:0}
+.band{padding:clamp(20px,3vw,40px) max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.top{padding-bottom:8px}
+#finding{margin-top:10px;max-width:70ch;color:var(--ink);font-size:17px}
+#finding b{color:var(--acc);font-weight:700}
+.sub{color:var(--mute);font-size:14px;margin-top:6px}
+.main{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(16px,3vw,36px);align-items:start;padding-top:12px}
+.globe{position:relative;aspect-ratio:1/1;width:100%;max-height:82vh;border-radius:50%;background:radial-gradient(circle at 42% 38%,#18275c 0%,#0f1a45 55%,var(--bg) 72%);touch-action:none;cursor:grab}
+.globe:active{cursor:grabbing}
+.globe canvas{position:absolute;inset:0;width:100%;height:100%}
+.hint{color:var(--mute);font-size:13px;margin-top:8px}
+.tip{position:absolute;pointer-events:none;background:#020718;border:1px solid var(--line);color:var(--ink);font-size:13px;padding:4px 8px;border-radius:6px;white-space:nowrap;transform:translate(10px,-120%);display:none;z-index:2}
+.panel{display:grid;gap:14px}
+.ctl{display:grid;gap:6px}
+.ctl>span{font-size:13px;color:var(--mute)}
+.segs{display:flex;flex-wrap:wrap;gap:4px}
+.seg,.chip{min-height:40px;padding:6px 12px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font:500 14px/1.2 inherit;font-family:inherit;border-radius:8px;cursor:pointer}
+.seg:hover,.chip:hover{border-color:var(--mute)}
+.seg.on{background:var(--acc);border-color:var(--acc);color:#0b1433;font-weight:700}
+.seg:focus-visible,.chip:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.chip{display:inline-flex;align-items:center;gap:6px}
+.chip input{accent-color:var(--acc);width:16px;height:16px;margin:0}
+select{min-height:40px;font:16px inherit;font-family:inherit;background:var(--bg2);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:4px 8px}
+.w4{display:grid;grid-template-columns:auto minmax(0,1fr) 3.2em;gap:6px 10px;align-items:center;font-size:13px;color:var(--mute)}
+.w4 input{width:100%;accent-color:var(--acc)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--mute);margin-top:10px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+.legend i.d{border-radius:1px;transform:rotate(45deg) scale(.85)}
+.reads{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,36px);border-top:1px solid var(--line);padding-top:20px}
+.row{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr) 3em;gap:8px;align-items:center;font-size:13px;margin:7px 0}
+.row .v{text-align:right;font-variant-numeric:tabular-nums;color:var(--ink);white-space:nowrap}
+.row .l{color:var(--ink)}
+.track{position:relative;height:10px;background:#18234d;border-radius:5px}
+.fill{position:absolute;top:0;bottom:0;left:0;background:var(--acc);border-radius:5px}
+.fill.neg{background:var(--s)}
+.tick{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--mute)}
+.xref{position:absolute;top:-4px;width:10px;height:18px;margin-left:-5px;border:2px solid var(--ink);border-radius:3px}
+.mid{position:absolute;top:-3px;bottom:-3px;left:50%;width:1px;background:var(--mute)}
+.mean{color:var(--mute);font-size:12px;margin-left:-.2em}
+.stack{display:flex;height:22px;border-radius:5px;overflow:hidden;gap:2px;margin:6px 0 2px}
+.stack div{display:flex;align-items:center;padding:0 6px;font-size:12px;color:#0b1433;font-weight:700;white-space:nowrap;overflow:visible}
+.keys{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;color:var(--mute);margin-bottom:8px}
+.keys i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+.note{font-size:13px;color:var(--mute);margin-top:6px}
+.sweep{border-top:1px solid var(--line)}
+.charts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:12px}
+.fig{position:relative;min-height:300px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+svg text{font:13px "Red Hat Text","Noto Sans KR",sans-serif;fill:var(--mute);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.notes{border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;color:var(--mute);font-size:15px}
+.notes p,.notes li{max-width:68ch}
+.notes ul{padding-left:1.1em;margin:6px 0}
+.notes b{color:var(--ink)}
+@media(max-width:900px){.main{grid-template-columns:minmax(0,1fr)}.reads{grid-template-columns:minmax(0,1fr)}.globe{max-height:none}}
+@media(max-width:700px){.charts,.notes{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="band top"><div class="wrap">
+  <h1>동물×배경 임베딩 구면</h1>
+  <p id="finding">데이터를 불러오는 중…</p>
+  <p class="sub">소(1,2)·말(1,3)·양(1,4) × 초원(5,6)·사막(7,8). 학습은 P(다수 배경 | 동물) = p의 편향 분포, 평가는 6개 조합 균등.</p>
+</div></header>
+
+<main class="band main wrap">
+  <section>
+    <div class="globe" id="globe"><canvas id="cv" aria-label="임베딩 구면: 드래그로 회전"></canvas><div class="tip" id="tip"></div></div>
+    <div class="legend" id="legend"></div>
+    <p class="hint">드래그: 회전 · 4D에서 Shift+드래그: w축 회전 · 더블클릭: 시점 초기화. 점에 마우스를 올리면 조합 이름이 나옵니다.</p>
+  </section>
+  <aside class="panel" aria-label="설정">
+    <div class="ctl"><span>학습 방법</span><div class="segs" id="c-method"></div></div>
+    <div class="ctl"><span>편향 p = P(다수 배경 | 동물)</span><div class="segs" id="c-p"></div></div>
+    <div class="ctl"><span>차원 · seed</span><div class="segs" id="c-dim"></div></div>
+    <div class="ctl"><span>동물/배경 크기 균형</span><div class="segs" id="c-bal"></div></div>
+    <div class="ctl"><span>색 기준 · 정렬</span><div class="segs" id="c-view"></div></div>
+    <div class="ctl" id="w4box"><span>4D 투영과 w축 회전</span><div class="segs" id="c-proj"></div>
+      <div class="w4"><label for="r0">x–w</label><input id="r0" type="range" min="-180" max="180" value="0"><output id="o0">0°</output>
+      <label for="r1">y–w</label><input id="r1" type="range" min="-180" max="180" value="0"><output id="o1">0°</output>
+      <label for="r2">z–w</label><input id="r2" type="range" min="-180" max="180" value="0"><output id="o2">0°</output></div></div>
+    <div class="ctl"><span>표시</span><div class="segs" id="c-layers"></div></div>
+    <div class="ctl"><span>원자 방향 화살표 (∂z/∂w<sub>i</sub>, 노이즈 없는 조합 중심에서)</span>
+      <select id="c-arrow" aria-label="원자 화살표"></select></div>
+  </aside>
+</main>
+
+<section class="band"><div class="wrap reads" id="reads"></div></section>
+
+<section class="band sweep"><div class="wrap">
+  <h2 id="sweep-title">편향에 따른 변화</h2>
+  <div class="segs" id="c-metric"></div>
+  <div class="charts"><div><h3>3D (S²)</h3><div class="fig"><svg id="sw3"></svg></div></div><div><h3>4D (S³)</h3><div class="fig"><svg id="sw4"></svg></div></div></div>
+  <p class="note">선: seed 3개 평균, 띠: ±1 표준편차. 노란 선이 지금 고른 방법입니다. 선을 누르면 그 방법으로 바뀝니다.</p>
+</div></section>
+
+<section class="band"><div class="wrap notes">
+  <div>
+    <h2>설정</h2>
+    <ul>
+      <li>u = Σ c<sub>i</sub>w<sub>i</sub>e<sub>i</sub>, w<sub>i</sub> ~ U(0.7, 1.3). 동물 원자(1–4)에는 배율 a를 곱합니다. <b>X 보정</b>은 X 공간에서 ‘배경만 바뀜’과 ‘동물만 바뀜’의 조합 중심 거리가 같아지도록 a를 맞춘 world, <b>원설계</b>는 a = 1입니다.</li>
+      <li>X = W₂ tanh(W₁u + b) + ε, ε ~ N(0, 0.04²I₃₂). mixer는 seed마다 다릅니다.</li>
+      <li>Positive: 같은 u에 독립 노이즈. Encoder 32→128→128→d, 출력 L2 정규화. <span id="cfg"></span></li>
+      <li>LocRL: root마다 다른 샘플에서 negative J개를 exp(−‖H−X<sub>m</sub>‖²/2t), H = X + √t·η로 다시 뽑습니다. t는 서로 다른 조합 중심 사이 평균 제곱거리 D̄의 배수입니다. 배경 oracle은 같은 배경 안에서 균등하게 뽑습니다.</li>
+    </ul>
+  </div>
+  <div>
+    <h2>읽는 법</h2>
+    <ul>
+      <li><b>인자 정렬</b>: 세로축 = 배경 방향(사막 − 초원 중심), 가로·깊이 = 동물 주효과 평면. 분리된 표현이면 위도가 배경, 경도가 동물인 삼각기둥이 됩니다.</li>
+      <li><b>배경 교체 경로</b>(실선, 동물 색): 동물 원자는 그대로 두고 초원→사막으로 보간한 입력의 임베딩. 세 동물의 경로가 평행하면 배경이 동물과 독립된 방향으로 표현된 것입니다. <b>동물 교체 경로</b>(점선, 배경 색)도 마찬가지입니다.</li>
+      <li><b>순수 원자·object</b>는 학습 때 한 번도 나오지 않은 입력(예: 소만, 사막만)이라 encoder의 외삽입니다.</li>
+      <li><b>4D 입체사영</b>: w = +1 극에서 사영하므로, w = 0인 적도는 기준 구가 되고 w < 0은 그 안쪽, w > 0은 바깥에 그려집니다. 극(w ≈ +1) 바로 근처의 점은 무한히 멀어져 보이지 않으니 w축 슬라이더로 돌려 보세요. <b>정사영</b>은 w를 점 크기로 보여줍니다.</li>
+      <li>S×N 비율은 6개 조합 중심의 분산 중 동물+배경 가법 모형으로 설명되지 않는 몫입니다. 0이면 가법적(평행사변형)이고, 기둥의 위도 간격과 무관합니다.</li>
+    </ul>
+  </div>
+</div></section>
+
+<script>
+{
+const CFG = __CONFIG__;
+const INLINE = __INLINE__;
+const AN = ["소", "말", "양"], BG = ["초원", "사막"], MAJOR = [0, 1, 0];
+const ANIMAL_ATOMS = [[0, 1], [0, 2], [0, 3]], BG_ATOMS = [[4, 5], [6, 7]];
+const AC = ["#338ced", "#e76624", "#00a888"], BC = ["#0aac23", "#e24d8b"];
+const INK = "#e8ecf7", MUTE = "#97a3c4", ACC = "#f7e463", SURF = "#0b1433", QUIET = "#55628f";
+const MORDER = ["infonce", "locrl_inf", "locrl_t0.5", "locrl_t0.125", "locrl_t0.03125", "bg_oracle"];
+const MLAB = {infonce: "InfoNCE", locrl_inf: "LocRL t=∞", "locrl_t0.5": "LocRL t=1/2", "locrl_t0.125": "LocRL t=1/8", "locrl_t0.03125": "LocRL t=1/32", bg_oracle: "배경 oracle"};
+const BLAB = {x: "X 보정", none: "원설계 (a=1)", u: "u 보정"};
+const METRICS = {
+  animal_xbg: {t: "동물 probe: 다른 배경으로 일반화", get: r => r.metrics.probe.animal_xbg, lo: 0, hi: 1, chance: 1 / 3},
+  animal_conflict: {t: "편향 학습 probe: 소수 조합 정확도", get: r => r.metrics.probe.animal_conflict, lo: 0, hi: 1, chance: 1 / 3},
+  bg_xanimal: {t: "배경 probe: 다른 동물로 일반화", get: r => r.metrics.probe.bg_xanimal, lo: 0, hi: 1, chance: 1 / 2},
+  SxN: {t: "S×N 상호작용 비율", get: r => r.metrics.geo.anova.SxN, lo: 0, hi: 1},
+  par_bg: {t: "배경 이동 평행성 (cos)", get: r => r.metrics.geo.parallel.bg, lo: -1, hi: 1, chance: 0},
+  par_animal: {t: "동물 이동 평행성 (cos)", get: r => r.metrics.geo.parallel.animal, lo: -1, hi: 1, chance: 0},
+};
+const st = {balance: "x", method: "infonce", p: 0.95, dim: 3, seed: 0, color: "animal", align: "factor", proj: "stereo",
+  layers: {samples: true, cent: true, bgc: true, anc: false, atoms: false, objs: false}, arrow: "none", metric: "animal_xbg"};
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const f2 = v => (v < 0 ? "−" : "") + Math.abs(v).toFixed(2);
+let RUNS = [], IDX = new Map(), RUN = null, BASE = null, DRAG = null, D = 3, HIT = [];
+const kOf = (b, m, p, d, s) => `${b}|${m}|${p}|${d}|${s}`;
+
+// ---------- linear algebra
+const dot = (a, b) => a.reduce((s, v, i) => s + v * b[i], 0);
+const nrm = a => Math.sqrt(dot(a, a));
+const sc = (a, k) => a.map(v => v * k);
+const sub = (a, b) => a.map((v, i) => v - b[i]);
+const add = (a, b) => a.map((v, i) => v + b[i]);
+const unit = a => sc(a, 1 / (nrm(a) || 1));
+const mv = (M, v) => M.map(r => dot(r, v));
+const mm = (A, B) => A.map(r => B[0].map((_, j) => r.reduce((s, v, k) => s + v * B[k][j], 0)));
+const eye = d => [...Array(d)].map((_, i) => [...Array(d)].map((_, j) => +(i === j)));
+const rot = (d, i, j, t) => { const R = eye(d), c = Math.cos(t), s = Math.sin(t); R[i][i] = c; R[j][j] = c; R[i][j] = -s; R[j][i] = s; return R; };
+const avg = arr => arr.reduce(add).map(v => v / arr.length);
+function gs(vecs, d) { const B = []; for (const v of vecs) { let w = v.slice(); for (const b of B) w = sub(w, sc(b, dot(w, b))); const n = nrm(w); if (n > 1e-6 && B.length < d) B.push(sc(w, 1 / n)); } return B; }
+function eig(A) {
+  const d = A.length, a = A.map(r => r.slice()), V = eye(d);
+  for (let it = 0; it < 60; it++) {
+    let off = 0; for (let i = 0; i < d; i++) for (let j = i + 1; j < d; j++) off += a[i][j] ** 2;
+    if (off < 1e-14) break;
+    for (let p = 0; p < d; p++) for (let q = p + 1; q < d; q++) {
+      if (Math.abs(a[p][q]) < 1e-14) continue;
+      const th = (a[q][q] - a[p][p]) / (2 * a[p][q]);
+      const t = (th >= 0 ? 1 : -1) / (Math.abs(th) + Math.sqrt(th * th + 1)), c = 1 / Math.sqrt(t * t + 1), s = t * c;
+      for (let k = 0; k < d; k++) { const x = a[k][p], y = a[k][q]; a[k][p] = c * x - s * y; a[k][q] = s * x + c * y; }
+      for (let k = 0; k < d; k++) { const x = a[p][k], y = a[q][k]; a[p][k] = c * x - s * y; a[q][k] = s * x + c * y; }
+      for (let k = 0; k < d; k++) { const x = V[k][p], y = V[k][q]; V[k][p] = c * x - s * y; V[k][q] = s * x + c * y; }
+    }
+  }
+  return a.map((r, i) => i).sort((i, j) => a[j][j] - a[i][i]).map(i => V.map(r => r[i]));
+}
+function factorAxes(C, d) {
+  const M = (s, n) => C[2 * s + n];
+  const v = sub(avg([0, 1, 2].map(s => M(s, 1))), avg([0, 1, 2].map(s => M(s, 0))));
+  const g = avg(C);
+  const B = gs([v, ...[0, 1, 2].map(s => sub(avg([M(s, 0), M(s, 1)]), g)), ...eye(d)], d);
+  return {bg: B[0], a1: B[1], a2: B[2], rest: B.slice(3)};
+}
+function baseView(run) {
+  const d = run.spec.dim, C = run.centroids;
+  let rows;
+  if (st.align === "pca") {
+    const P = run.points, m = avg(P), cov = eye(d).map(r => r.map(() => 0));
+    for (const p of P) { const c = sub(p, m); for (let i = 0; i < d; i++) for (let j = 0; j < d; j++) cov[i][j] += c[i] * c[j]; }
+    rows = eig(cov);
+    return rows;
+  }
+  const f = factorAxes(C, d);
+  rows = st.align === "bgw" && d === 4 ? [f.a1, f.a2, f.rest[0], f.bg] : [f.a1, f.bg, f.a2, ...f.rest];
+  return st.align === "bgw" && d === 4 ? mm(rot(4, 1, 2, 0.45), rows) : mm(rot(d, 1, 2, 0.45), rows);
+}
+function wRot() {
+  if (D !== 4) return eye(D);
+  const a = [0, 1, 2].map(i => +$("r" + i).value * Math.PI / 180);
+  return mm(mm(rot(4, 0, 3, a[0]), rot(4, 1, 3, a[1])), rot(4, 2, 3, a[2]));
+}
+const viewM = () => mm(mm(DRAG, wRot()), BASE);
+const frameM = () => mm(DRAG, wRot());
+
+// ---------- canvas
+const cv = $("cv"), ctx = cv.getContext("2d"), globe = $("globe"), tip = $("tip");
+let W = 0, H = 0, R = 0, CX = 0, CY = 0;
+const STEREO = 0.5;
+function proj(q) {
+  if (D === 3) return {x: q[0], y: q[1], z: q[2], w: 0, ok: true};
+  if (st.proj === "stereo") { const den = 1 - q[3]; if (den < 0.1) return {ok: false}; const k = STEREO / den; return {x: q[0] * k, y: q[1] * k, z: q[2] * k, w: q[3], ok: true}; }
+  return {x: q[0], y: q[1], z: q[2], w: q[3], ok: true};
+}
+const scr = p => [CX + R * p.x, CY - R * p.y];
+const depthA = p => { const z = D === 4 && st.proj === "stereo" ? Math.max(-1, Math.min(1, p.z / STEREO)) : p.z; return 0.28 + 0.62 * (z + 1) / 2; };
+function shape(x, y, r, diamond) { ctx.beginPath(); if (diamond) { ctx.moveTo(x, y - r * 1.25); ctx.lineTo(x + r * 1.25, y); ctx.lineTo(x, y + r * 1.25); ctx.lineTo(x - r * 1.25, y); ctx.closePath(); } else ctx.arc(x, y, r, 0, 7); }
+function arrowHead(x0, y0, x1, y1, col) { const a = Math.atan2(y1 - y0, x1 - x0), L = 7; ctx.fillStyle = col; ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x1 - L * Math.cos(a - 0.45), y1 - L * Math.sin(a - 0.45)); ctx.lineTo(x1 - L * Math.cos(a + 0.45), y1 - L * Math.sin(a + 0.45)); ctx.fill(); }
+function label(txt, x, y, col) { ctx.font = "600 13px 'Red Hat Text','Noto Sans KR',sans-serif"; ctx.lineWidth = 4; ctx.strokeStyle = SURF; ctx.strokeText(txt, x, y); ctx.fillStyle = col || INK; ctx.fillText(txt, x, y); }
+function wire() {
+  const F = frameM();
+  ctx.lineWidth = 1;
+  const circ = (fn, n = 96) => { let prev = null; for (let i = 0; i <= n; i++) { const t = i / n * 2 * Math.PI, c = fn(t); const v = D === 4 ? [...c, 0] : c; const p = proj(mv(F, v)); if (!p.ok) { prev = null; continue; } const s = scr(p); if (prev) { ctx.strokeStyle = (p.z + prev[2]) / 2 > 0 ? "rgba(151,163,196,.30)" : "rgba(151,163,196,.10)"; ctx.beginPath(); ctx.moveTo(prev[0], prev[1]); ctx.lineTo(s[0], s[1]); ctx.stroke(); } prev = [s[0], s[1], p.z]; } };
+  for (const lat of [-0.66, -0.33, 0, 0.33, 0.66]) { const r = Math.sqrt(1 - lat * lat); circ(t => [r * Math.cos(t), lat, r * Math.sin(t)]); }
+  for (let k = 0; k < 6; k++) { const ph = k * Math.PI / 6; circ(t => [Math.cos(t) * Math.cos(ph), Math.sin(t), Math.cos(t) * Math.sin(ph)]); }
+  ctx.strokeStyle = "rgba(151,163,196,.45)"; ctx.beginPath(); ctx.arc(CX, CY, R * (D === 4 && st.proj === "stereo" ? STEREO : 1), 0, 7); ctx.stroke();
+}
+function draw() {
+  const dpr = window.devicePixelRatio || 1, b = globe.getBoundingClientRect();
+  W = b.width; H = b.height; cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  CX = W / 2; CY = H / 2; R = Math.min(W, H) * (D === 4 && st.proj === "stereo" ? 0.62 : 0.43);
+  ctx.clearRect(0, 0, W, H); HIT = [];
+  if (!RUN) { label("이 조합의 실행 결과가 없습니다", CX - 100, CY); return; }
+  wire();
+  const V = viewM(), P = v => proj(mv(V, v)), r = RUN;
+  const curve = (pts, col, dash) => { ctx.setLineDash(dash ? [6, 5] : []); ctx.lineWidth = 2; let prev = null, last = null; for (const v of pts) { const p = P(v); if (!p.ok) { prev = null; continue; } const s = scr(p); if (prev) { ctx.globalAlpha = depthA(p); ctx.strokeStyle = col; ctx.beginPath(); ctx.moveTo(prev[0], prev[1]); ctx.lineTo(s[0], s[1]); ctx.stroke(); last = [prev, s]; } prev = s; } ctx.setLineDash([]); if (last) arrowHead(last[0][0], last[0][1], last[1][0], last[1][1], col); ctx.globalAlpha = 1; };
+  const items = [];
+  if (st.layers.samples) r.points.forEach((v, i) => { const p = P(v); if (p.ok) items.push({p, k: r.labels[i], kind: "pt"}); });
+  if (st.layers.cent) r.centroids.forEach((v, k) => { const p = P(unit(v)); if (p.ok) items.push({p, k, kind: "c"}); });
+  items.sort((a, b) => a.p.z - b.p.z);
+  for (const it of items.filter(i => i.kind === "pt")) {
+    const s = it.k >> 1, n = it.k & 1, [x, y] = scr(it.p);
+    const rr = 2.6 * (D === 4 && st.proj === "ortho" ? 0.6 + 0.7 * (it.p.w + 1) / 2 : 1);
+    ctx.globalAlpha = depthA(it.p); ctx.fillStyle = st.color === "animal" ? AC[s] : BC[n]; shape(x, y, rr, n === 1); ctx.fill();
+    HIT.push({x, y, t: `${AN[s]}·${BG[n]}${n !== MAJOR[s] ? " (학습 때 소수 조합)" : ""}`});
+  }
+  ctx.globalAlpha = 1;
+  if (st.layers.bgc) r.bg_curves.forEach((c, s) => curve(c, AC[s], false));
+  if (st.layers.anc) r.an_curves.forEach((c, i) => curve(c, BC[i >= 3 ? 1 : 0], true));
+  if (st.arrow !== "none") {
+    const atoms = st.arrow === "all" ? [0, 1, 2, 3, 4, 5, 6, 7] : [+st.arrow];
+    const mx = Math.max(...r.sens.flat(), 1e-9), al = 0.35 / mx;
+    r.z0.forEach((z, k) => atoms.forEach(i => {
+      const p0 = P(z), p1 = P(unit(add(z, sc(r.arrows[k][i], al)))); if (!p0.ok || !p1.ok) return;
+      const a = scr(p0), b = scr(p1), col = i < 4 ? INK : ACC;
+      ctx.strokeStyle = col; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(b[0], b[1]); ctx.stroke(); arrowHead(a[0], a[1], b[0], b[1], col);
+      if (st.arrow === "all") label(String(i + 1), b[0] + 3, b[1] - 3, col);
+      HIT.push({x: b[0], y: b[1], t: `원자 ${i + 1} 방향 @ ${AN[k >> 1]}·${BG[k & 1]} · |∂z/∂w| ${r.sens[k][i].toFixed(2)}`});
+    }));
+  }
+  for (const it of items.filter(i => i.kind === "c")) {
+    const s = it.k >> 1, n = it.k & 1, [x, y] = scr(it.p);
+    ctx.fillStyle = SURF; shape(x, y, 9, n === 1); ctx.fill();
+    ctx.fillStyle = st.color === "animal" ? AC[s] : BC[n]; shape(x, y, 6.5, n === 1); ctx.fill();
+    ctx.strokeStyle = INK; ctx.lineWidth = 1.5; shape(x, y, 6.5, n === 1); ctx.stroke();
+    label(`${AN[s]}·${BG[n][0]}`, x + 10, y + 4);
+    HIT.push({x, y, t: `중심 ${AN[s]}·${BG[n]} · 응집도 ${r.metrics.geo.concentration[it.k].toFixed(2)}`});
+  }
+  if (st.layers.atoms) r.atoms.forEach((v, i) => { const p = P(v); if (!p.ok) return; const [x, y] = scr(p); ctx.fillStyle = i < 4 ? INK : ACC; ctx.beginPath(); ctx.moveTo(x, y - 7); ctx.lineTo(x + 6, y + 4); ctx.lineTo(x - 6, y + 4); ctx.fill(); label(String(i + 1), x + 7, y - 4); HIT.push({x, y, t: `순수 원자 ${i + 1}만 켠 입력 (학습 분포 밖)`}); });
+  if (st.layers.objs) r.objects.forEach((v, i) => { const p = P(v); if (!p.ok) return; const [x, y] = scr(p); const nm = i < 3 ? AN[i] : BG[i - 3], col = i < 3 ? AC[i] : BC[i - 3]; ctx.strokeStyle = col; ctx.lineWidth = 2.5; shape(x, y, 9, i === 4); ctx.stroke(); label(nm + "만", x + 12, y + 4); HIT.push({x, y, t: `순수 ${nm} 입력 (학습 분포 밖)`}); });
+}
+const ro = new ResizeObserver(() => draw()); ro.observe(globe);
+
+// ---------- interaction
+let drag = null;
+globe.addEventListener("pointerdown", e => { drag = {x: e.clientX, y: e.clientY, w: e.shiftKey}; globe.setPointerCapture(e.pointerId); tip.style.display = "none"; });
+globe.addEventListener("pointermove", e => {
+  if (!drag) { hover(e); return; }
+  const dx = e.clientX - drag.x, dy = e.clientY - drag.y, k = 0.008; drag.x = e.clientX; drag.y = e.clientY;
+  const Rm = (drag.w || e.shiftKey) && D === 4 ? mm(rot(4, 1, 3, dy * k), rot(4, 0, 3, -dx * k)) : mm(rot(D, 1, 2, dy * k), rot(D, 0, 2, -dx * k));
+  DRAG = mm(Rm, DRAG); draw();
+});
+const endDrag = () => { drag = null; };
+globe.addEventListener("pointerup", endDrag); globe.addEventListener("pointercancel", endDrag);
+globe.addEventListener("pointerleave", () => { tip.style.display = "none"; });
+globe.addEventListener("dblclick", () => { DRAG = eye(D); [0, 1, 2].forEach(i => { $("r" + i).value = 0; $("o" + i).textContent = "0°"; }); draw(); });
+function hover(e) {
+  const b = globe.getBoundingClientRect(), x = e.clientX - b.left, y = e.clientY - b.top;
+  let best = null, bd = 100; for (const h of HIT) { const d = (h.x - x) ** 2 + (h.y - y) ** 2; if (d < bd) { bd = d; best = h; } }
+  if (best) { tip.textContent = best.t; tip.style.left = x + "px"; tip.style.top = y + "px"; tip.style.display = "block"; } else tip.style.display = "none";
+}
+[0, 1, 2].forEach(i => $("r" + i).addEventListener("input", e => { $("o" + i).textContent = e.target.value + "°"; draw(); }));
+
+// ---------- controls
+function seg(id, opts, cur, pick) {
+  const el = $(id);
+  el.innerHTML = opts.map((o, i) => `<button type="button" class="seg${o.on ?? (o.v === cur) ? " on" : ""}" data-i="${i}" aria-pressed="${!!(o.on ?? (o.v === cur))}">${esc(o.t)}</button>`).join("");
+  el.onclick = e => { const b = e.target.closest("button"); if (b) pick(opts[+b.dataset.i]); };
+}
+const uniq = a => [...new Set(a)];
+const avail = (f, filt) => uniq(RUNS.filter(filt || (() => true)).map(r => r.spec[f]));
+function controls() {
+  const ms = MORDER.filter(m => avail("method").includes(m));
+  seg("c-method", ms.map(m => ({v: m, t: MLAB[m] || m})), st.method, o => { st.method = o.v; update(); });
+  const ps = avail("p", r => r.spec.balance === st.balance).sort((a, b) => a - b);
+  seg("c-p", ps.map(p => ({v: p, t: p === 0.5 ? "0.5 (독립)" : String(p)})), st.p, o => { st.p = o.v; update(); });
+  const ds = avail("dim").sort(), ss = avail("seed").sort();
+  seg("c-dim", [...ds.map(d => ({v: "d" + d, t: d + "D", on: st.dim === d})), ...ss.map(s => ({v: "s" + s, t: "seed " + s, on: st.seed === s}))], null,
+    o => { if (o.v[0] === "d") st.dim = +o.v.slice(1); else st.seed = +o.v.slice(1); update(); });
+  seg("c-bal", avail("balance").sort((a, b) => (a !== "x") - (b !== "x")).map(b => ({v: b, t: BLAB[b] || b})), st.balance, o => { st.balance = o.v; update(); });
+  const al = [{v: "a:animal", t: "색: 동물", on: st.color === "animal"}, {v: "a:bg", t: "색: 배경", on: st.color === "bg"},
+    {v: "g:factor", t: "인자 정렬", on: st.align === "factor"}, {v: "g:pca", t: "PCA 정렬", on: st.align === "pca"}];
+  if (st.dim === 4) al.push({v: "g:bgw", t: "배경→w축", on: st.align === "bgw"});
+  seg("c-view", al, null, o => { const [k, v] = o.v.split(":"); if (k === "a") st.color = v; else { st.align = v; BASE = null; } update(); });
+  $("w4box").style.display = st.dim === 4 ? "" : "none";
+  seg("c-proj", [{v: "stereo", t: "입체사영"}, {v: "ortho", t: "정사영 (w = 크기)"}], st.proj, o => { st.proj = o.v; update(); });
+  const L = [["samples", "샘플 점"], ["cent", "조합 중심"], ["bgc", "배경 교체 경로"], ["anc", "동물 교체 경로"], ["atoms", "순수 원자"], ["objs", "순수 동물·배경"]];
+  $("c-layers").innerHTML = L.map(([k, t]) => `<label class="chip"><input type="checkbox" id="l-${k}" ${st.layers[k] ? "checked" : ""}>${t}</label>`).join("");
+  L.forEach(([k]) => $("l-" + k).onchange = e => { st.layers[k] = e.target.checked; draw(); });
+  const opts = [["none", "없음"], ...[...Array(8)].map((_, i) => [String(i), `원자 ${i + 1}${i === 0 ? " (동물 공통)" : i < 4 ? ` (${AN[i - 1]})` : ` (${BG[i < 6 ? 0 : 1]})`}`]), ["all", "전체 (번호 표시)"]];
+  $("c-arrow").innerHTML = opts.map(([v, t]) => `<option value="${v}" ${st.arrow === v ? "selected" : ""}>${t}</option>`).join("");
+  seg("c-metric", Object.entries(METRICS).map(([k, m]) => ({v: k, t: m.t})), st.metric, o => { st.metric = o.v; sweep(); });
+  $("legend").innerHTML = (st.color === "animal" ? AN.map((a, i) => `<span><i style="background:${AC[i]}"></i>${a}</span>`) : BG.map((b, i) => `<span><i style="background:${BC[i]}"></i>${b}</span>`)).join("")
+    + `<span><i style="background:${MUTE}"></i>○ 초원</span><span><i class="d" style="background:${MUTE}"></i>◇ 사막</span>`;
+}
+$("c-arrow").onchange = e => { st.arrow = e.target.value; draw(); };
+const group = (b, m, p, d) => RUNS.filter(r => r.spec.balance === b && r.spec.method === m && r.spec.p === p && r.spec.dim === d);
+function ms(rs, get) { const v = rs.map(get), m = v.reduce((a, b) => a + b, 0) / v.length; return [m, Math.sqrt(v.reduce((a, b) => a + (b - m) ** 2, 0) / v.length)]; }
+
+// ---------- readouts
+function bar(lab, v, mean, opt = {}) {
+  const lo = opt.lo ?? 0, hi = opt.hi ?? 1, pct = x => ((x - lo) / (hi - lo) * 100).toFixed(1);
+  const fill = lo < 0 ? `<div class="mid"></div><div class="fill${v < 0 ? " neg" : ""}" style="left:${pct(Math.min(0, v))}%;width:${(Math.abs(v) / (hi - lo) * 100).toFixed(1)}%"></div>` : `<div class="fill" style="width:${pct(v)}%"></div>`;
+  return `<div class="row"><span class="l">${lab}</span><div class="track">${fill}${opt.chance != null ? `<div class="tick" style="left:${pct(opt.chance)}%" title="우연 수준"></div>` : ""}${opt.xref != null ? `<div class="xref" style="left:${pct(opt.xref)}%" title="입력 X 그대로"></div>` : ""}</div><span class="v">${f2(v)}${mean != null ? `<br><span class="mean">μ ${f2(mean)}</span>` : ""}</span></div>`;
+}
+function stack(parts, cols, keys) {
+  return `<div class="stack">${parts.map((v, i) => v > 0.004 ? `<div style="flex:${v} 1 0;background:${cols[i]}" title="${keys[i]} ${(v * 100).toFixed(1)}%">${v > 0.12 ? (v * 100).toFixed(0) + "%" : ""}</div>` : "").join("")}</div>`;
+}
+function reads() {
+  const r = RUN; if (!r) { $("reads").innerHTML = ""; return; }
+  const g = group(st.balance, st.method, st.p, st.dim), pr = r.metrics.probe, xp = r.x_probe, geo = r.metrics.geo, w = r.world;
+  const mean = get => g.length > 1 ? ms(g, get)[0] : null;
+  const probes = [["동물 (균등)", "animal_iid", 1 / 3], ["배경 (균등)", "bg_iid", 1 / 2], ["동물: 다른 배경으로", "animal_xbg", 1 / 3], ["배경: 다른 동물로", "bg_xanimal", 1 / 2], ["동물: 편향 학습→균등", "animal_shift", 1 / 3], ["동물: 소수 조합", "animal_conflict", 1 / 3]];
+  const SC = ["#8ea0d6", "#4b5b8f", ACC], NK = ["동물 주효과 S", "배경 주효과 N", "상호작용 S×N"];
+  const NC = ["#cfd6ea", "#8ea0d6", "#4b5b8f", "#2c3a6e"], NN = ["같은 조합", "같은 배경·다른 동물", "같은 동물·다른 배경", "둘 다 다름"];
+  const act = (k, i) => ANIMAL_ATOMS[k >> 1].includes(i) || BG_ATOMS[k & 1].includes(i);
+  const sens = [...Array(8)].map((_, i) => { const a = [], b = []; r.sens.forEach((row, k) => (act(k, i) ? a : b).push(row[i])); const m = x => x.length ? x.reduce((p, q) => p + q, 0) / x.length : 0; return [m(a), m(b)]; });
+  const smax = Math.max(...sens.flat(), 1e-9);
+  const tRel = st.method.startsWith("locrl_t") ? st.method.slice(7) : null;
+  $("reads").innerHTML = `
+  <div><h3>선형 probe 정확도</h3><p class="note">막대: 임베딩 z · 세로 눈금: 우연 수준 · 네모: 입력 X 그대로 · μ: seed ${g.length}개 평균</p>
+    ${probes.map(([l, k, c]) => bar(l, pr[k], mean(x => x.metrics.probe[k]), {chance: c, xref: xp[k]})).join("")}</div>
+  <div><h3>조합 중심의 기하</h3>
+    <p class="note">중심 분산 분해 — 임베딩 z</p>${stack([geo.anova.S, geo.anova.N, geo.anova.SxN], SC, NK)}
+    <p class="note">입력 X (참고)</p>${stack([w.x_anova.S, w.x_anova.N, w.x_anova.SxN], SC, NK)}
+    <div class="keys">${NK.map((k, i) => `<span><i style="background:${SC[i]}"></i>${k}</span>`).join("")}</div>
+    ${bar("배경 이동 평행성", geo.parallel.bg, mean(x => x.metrics.geo.parallel.bg), {lo: -1, hi: 1, xref: w.x_parallel.bg})}
+    ${bar("동물 이동 평행성", geo.parallel.animal, mean(x => x.metrics.geo.parallel.animal), {lo: -1, hi: 1, xref: w.x_parallel.animal})}
+    ${bar("ΔS (기하 우세)", geo.delta_S, mean(x => x.metrics.geo.delta_S), {lo: -1, hi: 1})}
+    ${bar("평균 응집도", geo.concentration.reduce((a, b) => a + b, 0) / 6, mean(x => x.metrics.geo.concentration.reduce((a, b) => a + b, 0) / 6))}
+    <p class="note">ΔS = cos(같은 동물·다른 배경) − cos(다른 동물·같은 배경). 어느 인자가 기하를 지배하는지를 보는 값이지 분리 지표는 아닙니다.</p></div>
+  <div><h3>학습 신호와 원자 민감도</h3>
+    <p class="note">학습 중 negative 구성 · ESS ${r.metrics.ess}</p>${stack(r.metrics.neg_comp, NC, NN)}
+    <div class="keys">${NN.map((k, i) => `<span><i style="background:${NC[i]}"></i>${k} ${(r.metrics.neg_comp[i] * 100).toFixed(0)}%</span>`).join("")}</div>
+    <p class="note">원자별 |∂z/∂w<sub>i</sub>| — 채운 막대: 그 원자가 켜진 조합, 흐린 막대: 꺼진 조합</p>
+    ${sens.map(([a, b], i) => `<div class="row"><span class="l">원자 ${i + 1} ${i === 0 ? "공통" : i < 4 ? AN[i - 1] : BG[i < 6 ? 0 : 1]}</span><div class="track"><div class="fill" style="width:${(a / smax * 100).toFixed(1)}%;background:${i < 4 ? INK : ACC}"></div><div class="fill" style="width:${(b / smax * 100).toFixed(1)}%;background:${i < 4 ? INK : ACC};opacity:.35;top:6px"></div></div><span class="v">${a.toFixed(2)}</span></div>`).join("")}
+    <p class="note">world: 동물 원자 배율 a = ${w.animal_scale.toFixed(2)} · X 중심 거리² 배경만 ${w.x_pairs.bg_swap.toFixed(1)} / 동물만 ${w.x_pairs.animal_swap.toFixed(1)}${r.t_abs ? ` · t = ${r.t_abs.toFixed(2)} (D̄ × ${tRel})` : ""} · 최종 loss ${r.metrics.final_loss.toFixed(3)}</p></div>`;
+}
+
+// ---------- sweep chart
+function sweep() {
+  const m = METRICS[st.metric];
+  $("sweep-title").textContent = `편향에 따른 변화 — ${m.t}`;
+  [3, 4].forEach(d => {
+    const s = $("sw" + d), Wd = s.clientWidth, Hd = s.clientHeight; if (!Wd) return;
+    const ps = avail("p", r => r.spec.balance === st.balance).sort((a, b) => a - b);
+    const ml = 40, mr = Wd < 520 ? 70 : 104, mt = 12, mb = 40, iw = Wd - ml - mr, ih = Hd - mt - mb;
+    const X = i => ml + (ps.length < 2 ? iw / 2 : i / (ps.length - 1) * iw), Y = v => mt + (1 - (v - m.lo) / (m.hi - m.lo)) * ih;
+    const ticks = m.lo < 0 ? [-1, -0.5, 0, 0.5, 1] : [0, 0.25, 0.5, 0.75, 1];
+    let out = ticks.map(t => `<line x1="${ml}" x2="${ml + iw}" y1="${Y(t)}" y2="${Y(t)}" stroke="#1f2a52"/><text x="${ml - 8}" y="${Y(t) + 4}" text-anchor="end">${t}</text>`).join("");
+    if (m.chance != null) out += `<line x1="${ml}" x2="${ml + iw}" y1="${Y(m.chance)}" y2="${Y(m.chance)}" stroke="${MUTE}" stroke-width="1"/><text x="${ml + 4}" y="${Y(m.chance) - 5}">${m.lo < 0 ? "0" : "우연"}</text>`;
+    const ci = ps.indexOf(st.p); if (ci >= 0) out += `<rect x="${X(ci) - 14}" y="${mt}" width="28" height="${ih}" fill="rgba(247,228,99,.07)"/>`;
+    out += ps.map((p, i) => `<text x="${X(i)}" y="${mt + ih + 20}" text-anchor="middle">${Wd < 520 && i % 2 ? "" : p}</text>`).join("") + `<text x="${ml + iw / 2}" y="${Hd - 2}" text-anchor="middle">편향 p</text>`;
+    const series = MORDER.filter(k => avail("method").includes(k)).map(k => ({k, pts: ps.map((p, i) => { const g = group(st.balance, k, p, d); return g.length ? {i, p, v: ms(g, m.get), n: g.length} : null; }).filter(Boolean)})).filter(x => x.pts.length);
+    series.sort((a, b) => (a.k === st.method) - (b.k === st.method));
+    for (const sr of series) {
+      const on = sr.k === st.method, col = on ? ACC : QUIET;
+      const band = sr.pts.map(q => `${X(q.i)},${Y(Math.min(m.hi, q.v[0] + q.v[1]))}`).concat(sr.pts.slice().reverse().map(q => `${X(q.i)},${Y(Math.max(m.lo, q.v[0] - q.v[1]))}`)).join(" ");
+      out += `<g data-m="${sr.k}" style="cursor:pointer"><polygon points="${band}" fill="${col}" opacity="${on ? 0.16 : 0.07}"/><polyline points="${sr.pts.map(q => `${X(q.i)},${Y(q.v[0])}`).join(" ")}" fill="none" stroke="${col}" stroke-width="${on ? 3 : 2}" stroke-linejoin="round" stroke-linecap="round"/><polyline points="${sr.pts.map(q => `${X(q.i)},${Y(q.v[0])}`).join(" ")}" fill="none" stroke="transparent" stroke-width="14"/>${sr.pts.map(q => `<circle cx="${X(q.i)}" cy="${Y(q.v[0])}" r="${on ? 4.5 : 3.5}" fill="${col}" stroke="${SURF}" stroke-width="2"><title>${esc(MLAB[sr.k])} · p=${q.p} · ${f2(q.v[0])} ± ${q.v[1].toFixed(2)} (seed ${q.n})</title></circle>`).join("")}</g>`;
+    }
+    const ends = series.map(sr => { const q = sr.pts[sr.pts.length - 1]; return {k: sr.k, y0: Y(q.v[0]), y: Y(q.v[0]), x: X(q.i)}; }).sort((a, b) => a.y - b.y);
+    for (let i = 1; i < ends.length; i++) ends[i].y = Math.max(ends[i].y, ends[i - 1].y + 14);
+    const over = ends.length ? ends[ends.length - 1].y - (mt + ih) : 0; if (over > 0) ends.forEach(e => e.y -= over);
+    out += ends.map(e => `<line x1="${e.x + 5}" y1="${e.y0}" x2="${ml + iw + 8}" y2="${e.y - 4}" stroke="#33406e"/><text x="${ml + iw + 10}" y="${e.y}" style="fill:${e.k === st.method ? ACC : MUTE}">${esc((Wd < 520 ? MLAB[e.k].replace("LocRL ", "") : MLAB[e.k]))}</text>`).join("");
+    s.innerHTML = out;
+    s.onclick = e => { const gEl = e.target.closest("g[data-m]"); if (gEl) { st.method = gEl.dataset.m; update(); } };
+  });
+}
+const ro2 = new ResizeObserver(() => sweep()); ro2.observe($("sw3")); ro2.observe($("sw4"));
+
+// ---------- state
+function finding() {
+  const ps = avail("p", r => r.spec.balance === st.balance), p = ps.includes(0.95) ? 0.95 : Math.max(...ps);
+  const vals = MORDER.map(k => { const g = group(st.balance, k, p, st.dim); return g.length ? [k, ms(g, METRICS.animal_xbg.get)[0]] : null; }).filter(Boolean).sort((a, b) => b[1] - a[1]);
+  if (!vals.length) return;
+  const best = vals[0], worst = vals[vals.length - 1], base = vals.find(v => v[0] === "infonce");
+  const mid = base && base !== best && base !== worst ? `, InfoNCE ${base[1].toFixed(2)}` : "";
+  $("finding").innerHTML = `편향 p = ${p}, ${st.dim}D에서 한 배경으로 학습한 동물 probe를 다른 배경에 적용한 정확도: 최고 <b>${esc(MLAB[best[0]])} ${best[1].toFixed(2)}</b>, 최저 <b>${esc(MLAB[worst[0]])} ${worst[1].toFixed(2)}</b>${mid}. 우연 수준은 0.33입니다.`;
+}
+function update() {
+  const ps = avail("p", r => r.spec.balance === st.balance); if (!ps.includes(st.p)) st.p = ps.reduce((a, b) => Math.abs(b - st.p) < Math.abs(a - st.p) ? b : a);
+  if (st.dim !== 4 && st.align === "bgw") st.align = "factor";
+  const next = IDX.get(kOf(st.balance, st.method, st.p, st.dim, st.seed)) || null;
+  if (!next || D !== st.dim) { D = st.dim; DRAG = eye(D); }
+  RUN = next; BASE = RUN ? baseView(RUN) : null;
+  try { localStorage.setItem("ex2-view", JSON.stringify({...st, layers: st.layers})); } catch (e) {}
+  controls(); draw(); reads(); sweep(); finding();
+}
+async function load() {
+  if (INLINE) return INLINE;
+  const res = await fetch("runs.json"); const rd = res.body.getReader(), parts = []; let got = 0;
+  for (;;) { const {done, value} = await rd.read(); if (done) break; parts.push(value); got += value.length; $("finding").textContent = `데이터 받는 중… ${(got / 1e6).toFixed(1)} MB`; }
+  return JSON.parse(await new Blob(parts).text());
+}
+$("cfg").textContent = `${CFG.steps} step, batch ${CFG.batch}, τ = ${CFG.tau}, J = ${CFG.J}, 평가 조합당 ${CFG.n_eval}개 (그림에는 일부만).`;
+load().then(runs => {
+  RUNS = runs; RUNS.forEach(r => IDX.set(kOf(r.spec.balance, r.spec.method, r.spec.p, r.spec.dim, r.spec.seed), r));
+  try { const s = JSON.parse(localStorage.getItem("ex2-view") || "null"); if (s) Object.assign(st, s); } catch (e) {}
+  D = st.dim; DRAG = eye(D); update();
+}).catch(err => { $("finding").textContent = "데이터를 읽지 못했습니다: " + err.message; });
+}
+</script>
+</body>
+</html>

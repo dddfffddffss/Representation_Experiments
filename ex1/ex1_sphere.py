@@ -1,10 +1,10 @@
 """
-theory/ex1.md 실험 구현: compositional feature DAG + 고정 nonlinear mixing + InfoNCE (S^2 representation)
+theory/experiments.md 실험 1 구현: compositional feature DAG + 고정 nonlinear mixing + InfoNCE (S^2 representation)
 
   실험 1: positive = 같은 instance(u)에 독립 Gaussian noise만 다르게
   실험 2: positive = 같은 instance에서 활성 원자를 random masking한 두 부분 + noise
 
-ex1.md에 명시되지 않아 여기서 정한 값 (CLI로 변경 가능):
+문서에 명시되지 않아 여기서 정한 값 (CLI로 변경 가능):
   f_true hidden width = 64, W1 ~ N(0, 1/3), b ~ N(0, 0.1^2), W2 ~ N(0, 1/64)
   encoder = MLP 32-128-128-3 (GELU), tau = 0.1, batch = 256, Adam lr 1e-3
   masking: 활성 원자를 각각 p_keep = 0.6으로 유지 (빈 view는 원자 1개를 강제로 유지)
