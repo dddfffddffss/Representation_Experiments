@@ -53,3 +53,9 @@ cd ex2 && python ex2_animal_background.py --workers 32
 ```
 
 ex2 결과는 `ex2/results/`에 저장된다. 요약표 `summary.md`, 그림 `ex2_spheres.png`·`ex2_sweep.png`, 브라우저로 여는 단일 파일 뷰어 `ex2_viewer.html`이 생긴다.
+
+## 참조할만한 논문
+
+https://transformer-circuits.pub/2022/toy_model/index.html?utm_source=chatgpt.com
+
+https://arxiv.org/abs/2106.04619
